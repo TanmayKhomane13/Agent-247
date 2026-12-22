@@ -70,10 +70,17 @@ flowchart TD
 %%{init: {
     "theme": "base",
     "themeVariables": {
-        "lineColor": "#FF3B30",
-        "clusterBkg": "#1B1B1B",
-        "clusterBorder": "#555555"
-    }
+    "fontFamily": "Oswald, sans-serif",
+    "primaryColor": "#242424",
+    "primaryTextColor": "#FFFFFF",
+    "primaryBorderColor": "#555555",
+    "lineColor": "#FF3B30",
+    "tertiaryColor": "#151515",
+    "clusterBkg": "#1B1B1B",
+    "clusterBorder": "#777777",
+    "edgeLabelBackground": "#151515",
+    "titleColor": "#FFFFFF"
+}
 }}%%
 
 flowchart TD
