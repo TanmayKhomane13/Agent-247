@@ -4,4 +4,63 @@
   <img src="images/banner.png" width="100%" /><br>
 </p>
 
+**[Overview](#overview)** • **[Features](#key-features)** • **[Architecture](#system-architecture)** • **[Tech Stack](#tech-stack)** • **[Getting Started](#getting-started)**
+
 </div>
+
+## Overview
+
+<b>Agent <span style = "color: #ff3b30">247</span></b> is an AI-powered quick-service food discovery and recommendation agent designed to help users find, compare and choose food items based on their preferences, budget and nutritional requirements.
+
+It combines structured food information, semantic retrieval and customer review intelligence to deliver relevant, contextual and explainable food recommendations through natural-language interactions.
+
+## The Problem <b>Agent <span style = "color: #ff3b30">247</span></b> Seeks to Solve
+Choosing what to eat from the wide range of quick-service food options can be overwhelming.
+
+Users often need to navigate multiple menus, compare prices, understand nutritional information and go through customer reviews before making a decision.
+
+Some common challenges include:
+
+- **Information Overload:** Finding suitable food among numerous menu options.
+- **Fragmented Information:** Prices, nutritional details and customer feedback are often presented separately.
+- **Difficult Comparisons:** Evaluating food items based on budget, nutrition, portion size and customer feedback.
+- **Lack of Personalization:** Finding options that align with individual preferences and dietary requirements.
+
+## The Solution
+
+<b>Agent <span style = "color: #ff3b30">247</span></b> simplifies quick-service food discovery through an intelligent conversational interface. Users can describe their preferences in natural language and receive relevant, personalized recommendations.
+
+Key capabilities include:
+
+- **Food Discovery**: Find food based on preferences and budget.
+- **Nutritional Recommendations**: Discover food matching nutritional goals.
+- **Review Intelligence**: Understand customer feedback.
+- **Food Comparison**: Compare items across price, nutrition and reviews.
+
+### How <b>Agent <span style = "color: #ff3b30">247</span></b> Works for the User
+
+```mermaid
+flowchart TD
+    A(["What are you craving?"]) --> B["Tell Agent 247 your preferences"]
+    B --> C["Understand your needs"]
+    C --> D["Explore matching food options"]
+
+    D --> E["Check prices & nutrition"]
+    D --> F["Understand customer reviews"]
+
+    E --> G["Compare shortlisted options"]
+    F --> G
+
+    G --> H["Get personalized recommendations"]
+    H --> I(["Make an informed food choice"])
+
+    classDef startEnd fill:#151515,stroke:#FF3B30,color:#FF3B30,stroke-width:2px
+    classDef standard fill:#242424,stroke:#555555,color:#FFFFFF,stroke-width:1px
+    classDef highlight fill:#FF3B30,stroke:#FF3B30,color:#FFFFFF,stroke-width:2px
+
+    class A,I startEnd
+    class B,C,D,E,F,G standard
+    class H highlight
+
+    linkStyle default stroke:#FF3B30,stroke-width:1.5px
+```
