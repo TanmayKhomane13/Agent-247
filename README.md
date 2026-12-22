@@ -70,12 +70,7 @@ flowchart TD
 %%{init: {
     "theme": "base",
     "themeVariables": {
-        "fontFamily": "Oswald, sans-serif",
-        "primaryColor": "#242424",
-        "primaryTextColor": "#FFFFFF",
-        "primaryBorderColor": "#555555",
         "lineColor": "#FF3B30",
-        "tertiaryColor": "#151515",
         "clusterBkg": "#1B1B1B",
         "clusterBorder": "#555555"
     }
@@ -90,7 +85,7 @@ flowchart TD
     Router -->|OUT_OF_SCOPE| Redirect["Polite Redirection"]
 
     subgraph AgentLoop ["Agent Orchestration"]
-        Agent --> LLM["LLM Decision<br/>(Qwen2.5-3B-Instruct)"]
+        Agent --> LLM["GenLLM Decision"]
         LLM --> Action{"Next Action?"}
 
         Action -->|Tool Call| Tools["Food Retrieval Tools"]
@@ -138,19 +133,42 @@ flowchart TD
 
     UI --> Response(["Agent Response"])
 
-    classDef startEnd fill:#151515,stroke:#FF3B30,color:#FF3B30,stroke-width:2px
-    classDef brand fill:#FF3B30,stroke:#FF3B30,color:#FFFFFF,stroke-width:2px
-    classDef standard fill:#242424,stroke:#555555,color:#FFFFFF,stroke-width:1px
-    classDef decision fill:#151515,stroke:#FF3B30,color:#FFFFFF,stroke-width:2px
-    classDef storage fill:#151515,stroke:#FF3B30,color:#FFFFFF,stroke-width:2px
-    classDef data fill:#202020,stroke:#777777,color:#FFFFFF,stroke-width:1px
+    %% Start and end nodes
+    style User fill:#151515,stroke:#FF3B30,color:#FF3B30,stroke-width:2px
+    style Response fill:#151515,stroke:#FF3B30,color:#FF3B30,stroke-width:2px
 
-    class User,Response startEnd
-    class Agent brand
-    class Action decision
-    class SQLite,Chroma storage
-    class UI,Router,General,Redirect,LLM,Tools,SQLTool,RAGTool,SQLResult,RAGResult,Observation,Final,Clarify standard
-    class Catalogue,Reviews,Preprocess,Structured,TextDocs,Chunking,Embeddings,IDs data
+    %% Agent highlight
+    style Agent fill:#FF3B30,stroke:#FF3B30,color:#FFFFFF,stroke-width:2px
+
+    %% Decision and storage
+    style Action fill:#151515,stroke:#FF3B30,color:#FFFFFF,stroke-width:2px
+    style SQLite fill:#151515,stroke:#FF3B30,color:#FFFFFF,stroke-width:2px
+    style Chroma fill:#151515,stroke:#FF3B30,color:#FFFFFF,stroke-width:2px
+
+    %% Standard nodes
+    style UI fill:#242424,stroke:#555555,color:#FFFFFF
+    style Router fill:#242424,stroke:#555555,color:#FFFFFF
+    style General fill:#242424,stroke:#555555,color:#FFFFFF
+    style Redirect fill:#242424,stroke:#555555,color:#FFFFFF
+    style LLM fill:#242424,stroke:#555555,color:#FFFFFF
+    style Tools fill:#242424,stroke:#555555,color:#FFFFFF
+    style SQLTool fill:#242424,stroke:#555555,color:#FFFFFF
+    style RAGTool fill:#242424,stroke:#555555,color:#FFFFFF
+    style SQLResult fill:#242424,stroke:#555555,color:#FFFFFF
+    style RAGResult fill:#242424,stroke:#555555,color:#FFFFFF
+    style Observation fill:#242424,stroke:#555555,color:#FFFFFF
+    style Final fill:#242424,stroke:#555555,color:#FFFFFF
+    style Clarify fill:#242424,stroke:#555555,color:#FFFFFF
+
+    %% Data layer
+    style Catalogue fill:#202020,stroke:#777777,color:#FFFFFF
+    style Reviews fill:#202020,stroke:#777777,color:#FFFFFF
+    style Preprocess fill:#202020,stroke:#777777,color:#FFFFFF
+    style Structured fill:#202020,stroke:#777777,color:#FFFFFF
+    style TextDocs fill:#202020,stroke:#777777,color:#FFFFFF
+    style Chunking fill:#202020,stroke:#777777,color:#FFFFFF
+    style Embeddings fill:#202020,stroke:#777777,color:#FFFFFF
+    style IDs fill:#202020,stroke:#777777,color:#FFFFFF
 
     linkStyle default stroke:#FF3B30,stroke-width:1.5px
 ```
