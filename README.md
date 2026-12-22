@@ -218,13 +218,17 @@ The database consists of three tables: `restaurants`, `food_items` and `food_rev
         "layoutDirection": "LR"
     },
     "themeVariables": {
-        "fontFamily": "Oswald, sans-serif",
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "13px",
         "background": "#151515",
         "primaryColor": "#242424",
         "primaryTextColor": "#FFFFFF",
         "primaryBorderColor": "#FF3B30",
         "lineColor": "#FF3B30",
-        "tertiaryColor": "#151515"
+        "secondaryColor": "#1C1C1C",
+        "tertiaryColor": "#2A2A2A",
+        "attributeBackgroundColorOdd": "#1E1E1E",
+        "attributeBackgroundColorEven": "#2A2A2A"
     }
 }}%%
 
@@ -235,32 +239,32 @@ erDiagram
     FOOD_ITEMS ||--o{ FOOD_REVIEWS : receives
 
     RESTAURANTS {
-        INTEGER restaurant_id PK
-        TEXT restaurant_name
-        TEXT location
+        int restaurant_id PK
+        text restaurant_name
+        text location
     }
 
     FOOD_ITEMS {
-        INTEGER food_id PK
-        INTEGER restaurant_id FK
-        TEXT food_name
-        TEXT description
-        TEXT category
-        TEXT dietary_type
-        REAL price
-        REAL calories
-        REAL protein
-        REAL carbohydrates
-        REAL fat
-        REAL fibre
+        int food_id PK
+        int restaurant_id FK
+        text food_name
+        text description
+        text category
+        text dietary_type
+        real price
+        real calories
+        real protein
+        real carbohydrates
+        real fat
+        real fibre
     }
 
     FOOD_REVIEWS {
-        INTEGER review_id PK
-        INTEGER food_id FK
-        TEXT review_text
-        REAL rating
-        TEXT source
+        int review_id PK
+        int food_id FK
+        text review_text
+        real rating
+        text source
     }
 ```
 
