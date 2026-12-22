@@ -202,3 +202,66 @@ flowchart TD
 
     linkStyle default stroke:#FF3B30,stroke-width:1.5px     
 ```
+
+## Database Design
+
+Agent 247 uses **SQLite** to store structured restaurant, food catalogue and customer review data.
+
+The database consists of three tables: `restaurants`, `food_items` and `food_reviews`.
+
+### Entity Relationship Diagram
+
+```mermaid
+%%{init: {
+    "theme": "base",
+    "er": {
+        "layoutDirection": "LR"
+    },
+    "themeVariables": {
+        "fontFamily": "Oswald, sans-serif",
+        "background": "#151515",
+        "primaryColor": "#242424",
+        "primaryTextColor": "#FFFFFF",
+        "primaryBorderColor": "#FF3B30",
+        "lineColor": "#FF3B30",
+        "tertiaryColor": "#151515"
+    }
+}}%%
+
+erDiagram
+    direction LR
+
+    RESTAURANTS ||--o{ FOOD_ITEMS : offers
+    FOOD_ITEMS ||--o{ FOOD_REVIEWS : receives
+
+    RESTAURANTS {
+        INTEGER restaurant_id PK
+        TEXT restaurant_name
+        TEXT location
+    }
+
+    FOOD_ITEMS {
+        INTEGER food_id PK
+        INTEGER restaurant_id FK
+        TEXT food_name
+        TEXT description
+        TEXT category
+        TEXT dietary_type
+        REAL price
+        REAL calories
+        REAL protein
+        REAL carbohydrates
+        REAL fat
+        REAL fibre
+    }
+
+    FOOD_REVIEWS {
+        INTEGER review_id PK
+        INTEGER food_id FK
+        TEXT review_text
+        REAL rating
+        TEXT source
+    }
+```
+
+SQLite serves as the source of truth, while ChromaDB indexes food descriptions and customer reviews for semantic retrieval. Consistent IDs maintain relationships between both databases.
