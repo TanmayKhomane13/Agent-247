@@ -69,31 +69,49 @@ flowchart TD
 ```mermaid
 %%{init: {
     "theme": "base",
+    "flowchart": {
+        "htmlLabels": true,
+        "nodeSpacing": 35,
+        "rankSpacing": 50,
+        "curve": "linear"
+    },
     "themeVariables": {
-    "fontFamily": "Oswald, sans-serif",
-    "primaryColor": "#242424",
-    "primaryTextColor": "#FFFFFF",
-    "primaryBorderColor": "#555555",
-    "lineColor": "#FF3B30",
-    "tertiaryColor": "#151515",
-    "clusterBkg": "#1B1B1B",
-    "clusterBorder": "#777777",
-    "edgeLabelBackground": "#151515",
-    "titleColor": "#FFFFFF"
-}
+        "fontFamily": "Oswald, sans-serif",
+        "primaryColor": "#242424",
+        "primaryTextColor": "#FFFFFF",
+        "primaryBorderColor": "#555555",
+        "lineColor": "#FF3B30",
+        "tertiaryColor": "#151515",
+        "clusterBkg": "#1B1B1B",
+        "clusterBorder": "#777777",
+        "edgeLabelBackground": "#151515",
+        "titleColor": "#FFFFFF"
+    }
 }}%%
 
 flowchart TD
-    User(["User Query"]) --> UI["Gradio Interface"]
-    UI --> Router["Intent Classifier<br/>(DistilBERT)"]
+    User(["User Query"])
+    UI["Gradio Interface"]
+    Router["Intent Classifier<br/>(DistilBERT)"]
 
-    Router -->|FOOD_QUERY| Agent["AGENT 247<br/>Custom ReAct Agent"]
-    Router -->|GENERAL| General["General Response<br/>(GenLLM)"]
-    Router -->|OUT_OF_SCOPE| Redirect["Polite Redirection"]
+    User --> UI
+    UI --> Router
+
+    Router --> FoodRoute["FOOD_QUERY"]
+    Router --> GeneralRoute["GENERAL"]
+    Router --> ScopeRoute["OUT_OF_SCOPE"]
+
+    FoodRoute --> Agent
 
     subgraph AgentLoop ["Agent Orchestration"]
-        Agent --> LLM["GenLLM Decision"]
-        LLM --> Action{"Next Action?"}
+        direction TD
+
+        Agent["AGENT 247<br/>Custom ReAct Agent"]
+        LLM["GenLLM Decision"]
+        Action{"Next Action?"}
+
+        Agent --> LLM
+        LLM --> Action
 
         Action -->|Tool Call| Tools["Food Retrieval Tools"]
         Action -->|Finish| Final["Final Response"]
@@ -114,7 +132,19 @@ flowchart TD
         Observation --> Agent
     end
 
+    GeneralRoute --> General["General Response<br/>(GenLLM)"]
+    ScopeRoute --> Redirect["Polite Redirection"]
+
+    Final --> UI
+    Clarify --> UI
+    General --> UI
+    Redirect --> UI
+
+    UI --> Response(["Agent Response"])
+
     subgraph DataLayer ["Food Knowledge & Data Layer"]
+        direction TD
+
         Catalogue["Food Catalogue & Restaurant Data"]
         Reviews["Food Descriptions & Customer Reviews"]
 
@@ -133,26 +163,20 @@ flowchart TD
         Chroma -.-> IDs
     end
 
-    Final --> UI
-    Clarify --> UI
-    General --> UI
-    Redirect --> UI
-
-    UI --> Response(["Agent Response"])
-
-    %% Start and end nodes
+    %% Branding
     style User fill:#151515,stroke:#FF3B30,color:#FF3B30,stroke-width:2px
     style Response fill:#151515,stroke:#FF3B30,color:#FF3B30,stroke-width:2px
 
-    %% Agent highlight
     style Agent fill:#FF3B30,stroke:#FF3B30,color:#FFFFFF,stroke-width:2px
 
-    %% Decision and storage
+    style FoodRoute fill:#151515,stroke:#FF3B30,color:#FF3B30,stroke-width:2px
+    style GeneralRoute fill:#151515,stroke:#777777,color:#FFFFFF
+    style ScopeRoute fill:#151515,stroke:#777777,color:#FFFFFF
+
     style Action fill:#151515,stroke:#FF3B30,color:#FFFFFF,stroke-width:2px
     style SQLite fill:#151515,stroke:#FF3B30,color:#FFFFFF,stroke-width:2px
     style Chroma fill:#151515,stroke:#FF3B30,color:#FFFFFF,stroke-width:2px
 
-    %% Standard nodes
     style UI fill:#242424,stroke:#555555,color:#FFFFFF
     style Router fill:#242424,stroke:#555555,color:#FFFFFF
     style General fill:#242424,stroke:#555555,color:#FFFFFF
@@ -167,7 +191,6 @@ flowchart TD
     style Final fill:#242424,stroke:#555555,color:#FFFFFF
     style Clarify fill:#242424,stroke:#555555,color:#FFFFFF
 
-    %% Data layer
     style Catalogue fill:#202020,stroke:#777777,color:#FFFFFF
     style Reviews fill:#202020,stroke:#777777,color:#FFFFFF
     style Preprocess fill:#202020,stroke:#777777,color:#FFFFFF
@@ -177,5 +200,5 @@ flowchart TD
     style Embeddings fill:#202020,stroke:#777777,color:#FFFFFF
     style IDs fill:#202020,stroke:#777777,color:#FFFFFF
 
-    linkStyle default stroke:#FF3B30,stroke-width:1.5px
+    linkStyle default stroke:#FF3B30,stroke-width:1.5px     
 ```
