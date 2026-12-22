@@ -212,25 +212,7 @@ The database consists of three tables: `restaurants`, `food_items` and `food_rev
 ### Entity Relationship Diagram
 
 ```mermaid
-%%{init: {
-    "theme": "base",
-    "er": {
-        "layoutDirection": "LR"
-    },
-    "themeVariables": {
-        "fontFamily": "Arial, Helvetica, sans-serif",
-        "fontSize": "13px",
-        "background": "#151515",
-        "primaryColor": "#242424",
-        "primaryTextColor": "#FFFFFF",
-        "primaryBorderColor": "#FF3B30",
-        "lineColor": "#FF3B30",
-        "secondaryColor": "#1C1C1C",
-        "tertiaryColor": "#2A2A2A",
-        "attributeBackgroundColorOdd": "#1E1E1E",
-        "attributeBackgroundColorEven": "#2A2A2A"
-    }
-}}%%
+%%{init: { "theme": "dark" }}%%
 
 erDiagram
     direction LR
