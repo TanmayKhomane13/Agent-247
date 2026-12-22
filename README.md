@@ -10,11 +10,11 @@
 
 ## Overview
 
-<b>Agent <span style = "color: #ff3b30">247</span></b> is an AI-powered quick-service food discovery and recommendation agent designed to help users find, compare and choose food items based on their preferences, budget and nutritional requirements.
+<b>Agent 247</b> is an AI-powered quick-service food discovery and recommendation agent designed to help users find, compare and choose food items based on their preferences, budget and nutritional requirements.
 
 It combines structured food information, semantic retrieval and customer review intelligence to deliver relevant, contextual and explainable food recommendations through natural-language interactions.
 
-## The Problem <b>Agent <span style = "color: #ff3b30">247</span></b> Seeks to Solve
+## The Problem <b>Agent 247</b> Seeks to Solve
 Choosing what to eat from the wide range of quick-service food options can be overwhelming.
 
 Users often need to navigate multiple menus, compare prices, understand nutritional information and go through customer reviews before making a decision.
@@ -28,7 +28,7 @@ Some common challenges include:
 
 ## The Solution
 
-<b>Agent <span style = "color: #ff3b30">247</span></b> simplifies quick-service food discovery through an intelligent conversational interface. Users can describe their preferences in natural language and receive relevant, personalized recommendations.
+<b>Agent 247</span></b> simplifies quick-service food discovery through an intelligent conversational interface. Users can describe their preferences in natural language and receive relevant, personalized recommendations.
 
 Key capabilities include:
 
@@ -37,7 +37,7 @@ Key capabilities include:
 - **Review Intelligence**: Understand customer feedback.
 - **Food Comparison**: Compare items across price, nutrition and reviews.
 
-### How <b>Agent <span style = "color: #ff3b30">247</span></b> Works for the User
+### How <b>Agent 247</b> Works for the User
 
 ```mermaid
 flowchart TD
@@ -61,6 +61,96 @@ flowchart TD
     class A,I startEnd
     class B,C,D,E,F,G standard
     class H highlight
+
+    linkStyle default stroke:#FF3B30,stroke-width:1.5px
+```
+## System Architecture
+
+```mermaid
+%%{init: {
+    "theme": "base",
+    "themeVariables": {
+        "fontFamily": "Oswald, sans-serif",
+        "primaryColor": "#242424",
+        "primaryTextColor": "#FFFFFF",
+        "primaryBorderColor": "#555555",
+        "lineColor": "#FF3B30",
+        "tertiaryColor": "#151515",
+        "clusterBkg": "#1B1B1B",
+        "clusterBorder": "#555555"
+    }
+}}%%
+
+flowchart TD
+    User(["User Query"]) --> UI["Gradio Interface"]
+    UI --> Router["Intent Classifier<br/>(DistilBERT)"]
+
+    Router -->|FOOD_QUERY| Agent["AGENT 247<br/>Custom ReAct Agent"]
+    Router -->|GENERAL| General["General Response<br/>(GenLLM)"]
+    Router -->|OUT_OF_SCOPE| Redirect["Polite Redirection"]
+
+    subgraph AgentLoop ["Agent Orchestration"]
+        Agent --> LLM["LLM Decision<br/>(Qwen2.5-3B-Instruct)"]
+        LLM --> Action{"Next Action?"}
+
+        Action -->|Tool Call| Tools["Food Retrieval Tools"]
+        Action -->|Finish| Final["Final Response"]
+        Action -->|Clarification| Clarify["Request Missing Information"]
+
+        Tools --> SQLTool["Structured Retrieval Tool"]
+        Tools --> RAGTool["Semantic Retrieval Tool"]
+
+        SQLTool --> SQLite[("SQLite")]
+        RAGTool --> Chroma[("ChromaDB")]
+
+        SQLite --> SQLResult["Structured Data<br/>Food Items, Prices & Nutrition"]
+        Chroma --> RAGResult["Relevant Documents<br/>Food Descriptions & Reviews"]
+
+        SQLResult --> Observation["Tool Observation"]
+        RAGResult --> Observation
+
+        Observation --> Agent
+    end
+
+    subgraph DataLayer ["Food Knowledge & Data Layer"]
+        Catalogue["Food Catalogue & Restaurant Data"]
+        Reviews["Food Descriptions & Customer Reviews"]
+
+        Catalogue --> Preprocess["Data Preprocessing"]
+        Reviews --> Preprocess
+
+        Preprocess --> Structured["Structured Records"]
+        Preprocess --> TextDocs["Text Documents"]
+
+        Structured --> SQLite
+        TextDocs --> Chunking["Document Chunking"]
+        Chunking --> Embeddings["Embedding Model"]
+        Embeddings --> Chroma
+
+        SQLite -.-> IDs["Consistent Food IDs"]
+        Chroma -.-> IDs
+    end
+
+    Final --> UI
+    Clarify --> UI
+    General --> UI
+    Redirect --> UI
+
+    UI --> Response(["Agent Response"])
+
+    classDef startEnd fill:#151515,stroke:#FF3B30,color:#FF3B30,stroke-width:2px
+    classDef brand fill:#FF3B30,stroke:#FF3B30,color:#FFFFFF,stroke-width:2px
+    classDef standard fill:#242424,stroke:#555555,color:#FFFFFF,stroke-width:1px
+    classDef decision fill:#151515,stroke:#FF3B30,color:#FFFFFF,stroke-width:2px
+    classDef storage fill:#151515,stroke:#FF3B30,color:#FFFFFF,stroke-width:2px
+    classDef data fill:#202020,stroke:#777777,color:#FFFFFF,stroke-width:1px
+
+    class User,Response startEnd
+    class Agent brand
+    class Action decision
+    class SQLite,Chroma storage
+    class UI,Router,General,Redirect,LLM,Tools,SQLTool,RAGTool,SQLResult,RAGResult,Observation,Final,Clarify standard
+    class Catalogue,Reviews,Preprocess,Structured,TextDocs,Chunking,Embeddings,IDs data
 
     linkStyle default stroke:#FF3B30,stroke-width:1.5px
 ```
