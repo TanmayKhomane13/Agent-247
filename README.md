@@ -250,4 +250,49 @@ erDiagram
     }
 ```
 
-SQLite serves as the source of truth, while ChromaDB indexes food descriptions and customer reviews for semantic retrieval. Consistent IDs maintain relationships between both databases.
+### Database Tables & Attributes
+
+#### 1. `restaurants`
+
+Stores information about restaurants available in Agent 247's food catalogue.
+
+| Attribute | Data Type | Description |
+|---|---|---|
+| `restaurant_id` | INTEGER | Primary key identifying each restaurant. |
+| `restaurant_name` | TEXT | Name of the restaurant. |
+| `location` | TEXT | Restaurant location. |
+
+#### 2. `food_items`
+
+Stores food catalogue information, including descriptions, prices and nutritional values.
+
+| Attribute | Data Type | Description |
+|---|---|---|
+| `food_id` | INTEGER | Primary key identifying each food item. |
+| `restaurant_id` | INTEGER | Foreign key referencing `restaurants`. |
+| `food_name` | TEXT | Name of the food item. |
+| `description` | TEXT | Description of the food item. |
+| `category` | TEXT | Food category, such as Burger, Wrap or Beverage. |
+| `dietary_type` | TEXT | Dietary classification, such as Vegetarian or Non-Vegetarian. |
+| `price` | REAL | Price of one food item. |
+| `calories` | REAL | Calories per item. |
+| `protein` | REAL | Protein per item (g). |
+| `carbohydrates` | REAL | Carbohydrates per item (g). |
+| `fat` | REAL | Fat per item (g). |
+| `fibre` | REAL | Fibre per item (g). |
+
+#### 3. `food_reviews`
+
+Stores customer feedback associated with individual food items.
+
+| Attribute | Data Type | Description |
+|---|---|---|
+| `review_id` | INTEGER | Primary key identifying each review. |
+| `food_id` | INTEGER | Foreign key referencing `food_items`. |
+| `review_text` | TEXT | Original customer review. |
+| `rating` | REAL | Customer rating (0–5), if available. |
+| `source` | TEXT | Platform or source from which the review was obtained. |
+
+> [!NOTE]
+> Nutritional values are recorded per food item, where one item represents one serving.
+> Missing nutritional values and ratings may be stored as `NULL`.
