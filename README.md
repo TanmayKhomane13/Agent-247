@@ -28,14 +28,41 @@ Some common challenges include:
 
 ## The Solution
 
-<b>Agent 247</span></b> simplifies quick-service food discovery through an intelligent conversational interface. Users can describe their preferences in natural language and receive relevant, personalized recommendations.
+**Agent 247** simplifies quick-service food discovery through an intelligent conversational interface. Users can describe their preferences in natural language and receive relevant, personalized recommendations.
 
-Key capabilities include:
+### Key Features
 
-- **Food Discovery**: Find food based on preferences and budget.
-- **Nutritional Recommendations**: Discover food matching nutritional goals.
-- **Review Intelligence**: Understand customer feedback.
-- **Food Comparison**: Compare items across price, nutrition and reviews.
+```mermaid
+%%{init: {
+    "theme": "base",
+    "flowchart": {
+        "nodeSpacing": 30,
+        "rankSpacing": 50,
+        "curve": "basis"
+    },
+    "themeVariables": {
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "13px",
+        "lineColor": "#FF3B30"
+    }
+}}%%
+
+flowchart TD
+    Core(["Agent 247<br/>Conversational Engine"])
+
+    Core --> F1["<b>Food Discovery</b><br/>Find food by preferences<br/>and budget"]
+    Core --> F2["<b>Nutritional Recommendations</b><br/>Match items to<br/>nutritional goals"]
+    Core --> F3["<b>Review Intelligence</b><br/>Summarize and understand<br/>customer feedback"]
+    Core --> F4["<b>Food Comparison</b><br/>Compare price, nutrition,<br/>and reviews"]
+
+    style Core fill:#FF3B30,stroke:#FF3B30,color:#FFFFFF,stroke-width:2px
+    style F1 fill:#242424,stroke:#555555,color:#FFFFFF,stroke-width:1.5px
+    style F2 fill:#242424,stroke:#555555,color:#FFFFFF,stroke-width:1.5px
+    style F3 fill:#242424,stroke:#555555,color:#FFFFFF,stroke-width:1.5px
+    style F4 fill:#242424,stroke:#555555,color:#FFFFFF,stroke-width:1.5px
+
+    linkStyle default stroke:#FF3B30,stroke-width:1.5px
+```
 
 ### How <b>Agent 247</b> Works for the User
 
@@ -64,6 +91,7 @@ flowchart TD
 
     linkStyle default stroke:#FF3B30,stroke-width:1.5px
 ```
+
 ## System Architecture
 
 ```mermaid
