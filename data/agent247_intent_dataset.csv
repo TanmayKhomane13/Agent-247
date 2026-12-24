@@ -1,0 +1,1501 @@
+text,label,label_id
+Can you explain your approach to recommendation ranking?,GENERAL,1
+Compare the macros and price of two popular protein smoothies from café chains.,FOOD_QUERY,0
+"Between a protein bagel and a quinoa power bowl, which is better value for under ₹200?",FOOD_QUERY,0
+How do I measure runtime in TypeScript?,OUT_OF_SCOPE,2
+Can you explain your approach to vegan and Jain tags?,GENERAL,1
+"Hey, quick one! Show me a jain cold brew protein shake under 450 kcal and ₹180.",FOOD_QUERY,0
+I need study notes on solar flares and a quick summary of logarithms.,OUT_OF_SCOPE,2
+Quick question about the app: what should I know about macro estimation accuracy?,GENERAL,1
+"Hello, I wanted to understand vegan and Jain tags before using the assistant.",GENERAL,1
+Pair two food-court counter items Indiranagar so I reach 14g fibre and 38g protein below ₹120.,FOOD_QUERY,0
+"Want two high-protein items to combine from a quick-service chain menu: target 32g protein, 15g fibre, under 300 kcal.",FOOD_QUERY,0
+Need a savory grab-and-go bite under ₹220 with roughly 550 kcal.,FOOD_QUERY,0
+How do lithium-ion batteries degrade over time?,OUT_OF_SCOPE,2
+Can you explain your approach to subscription pricing?,GENERAL,1
+I'm new here—how reliable is Agent 247 with delivery limitations?,GENERAL,1
+"Want two non-veg items to combine from a food-court counter menu: target 22g protein, 14g fibre, under 700 kcal.",FOOD_QUERY,0
+Just checking in.,GENERAL,1
+What do customer reviews say about the egg bhurji sandwich at salad bar spots Juhu?,FOOD_QUERY,0
+"Good morning, I'm exploring what you can do.",GENERAL,1
+Find a QSR bowl with at least 40g protein and under 500 kcal.,FOOD_QUERY,0
+Quick question about the app: what should I know about delivery limitations?,GENERAL,1
+Check ratings for low-carb options at café chains Saket priced below ₹200.,FOOD_QUERY,0
+"Skip fried stuff—find a crispy, vegan quick-service restaurant meal with approx 28g protein under ₹180.",FOOD_QUERY,0
+Which gaming mouse is the best buy under ₹1500?,OUT_OF_SCOPE,2
+Draft a quick social media post about cricket world cup and Norway.,OUT_OF_SCOPE,2
+"Between a chicken tikka rice bowl and a egg bhurji sandwich, which is better value for under ₹320?",FOOD_QUERY,0
+Any wrap chain near my office offering a meal below 350 kcal and under ₹250?,FOOD_QUERY,0
+How does thermodynamics work in everyday life?,OUT_OF_SCOPE,2
+"Compare moong dal chilla roll vs chicken tikka rice bowl on protein, calories, and customer ratings.",FOOD_QUERY,0
+Is manual area input included for everyone without paying?,GENERAL,1
+Draft a quick social media post about EV policies and Vietnam.,OUT_OF_SCOPE,2
+Write a polite email asking for two days of sick leave. Also check if it's supposed to rain in Pimpri tomorrow.,OUT_OF_SCOPE,2
+Write a quick Java snippet to measure runtime.,OUT_OF_SCOPE,2
+Need a light grab-and-go bite under ₹120 with roughly 350 kcal.,FOOD_QUERY,0
+Combine a grilled chicken wrap with a side from a quick-service restaurant to hit 42g protein under ₹200.,FOOD_QUERY,0
+Which coffee shop Banjara Hills gives the most protein per rupee if my budget is ₹250?,FOOD_QUERY,0
+Need a main and a side from a quick-service restaurant that together stay under 500 kcal and hit 30g protein.,FOOD_QUERY,0
+"Between a moong dal chilla roll and a grilled chicken wrap, which is better value for under ₹200?",FOOD_QUERY,0
+Draft a quick social media post about cricket world cup and Peru.,OUT_OF_SCOPE,2
+Convert 77 km to miles.,OUT_OF_SCOPE,2
+"Hello, I wanted to understand supported cities before using the assistant.",GENERAL,1
+Which QSR Kothrud gives the most protein per rupee if my budget is ₹120?,FOOD_QUERY,0
+"Budget max ₹150, calories under 600 kcal. Find me a well-reviewed hearty food-court counter pick Pimpri.",FOOD_QUERY,0
+Give me a practice problem on trigonometric identities with the solution.,OUT_OF_SCOPE,2
+Combine a high-fibre side with a grilled wrap to get 15g fibre and 32g protein under ₹260.,FOOD_QUERY,0
+How does manual area input work in Agent 247?,GENERAL,1
+Where do your nutritional values come from?,GENERAL,1
+Need a light grab-and-go bite under ₹200 with roughly 550 kcal.,FOOD_QUERY,0
+I need study notes on thermodynamics and a quick summary of eigenvalues.,OUT_OF_SCOPE,2
+Quick question about the app: what should I know about vegan and Jain tags?,GENERAL,1
+"Good evening, how should I phrase my questions to get the best output?",GENERAL,1
+I need study notes on solar flares and a quick summary of binomial probability.,OUT_OF_SCOPE,2
+What's the latest update on global markets and the weather in Delhi?,OUT_OF_SCOPE,2
+"Hey there, can you give me a one-line intro?",GENERAL,1
+Check customer feedback for the low-cal flatbreads at QSR spots near Powai.,FOOD_QUERY,0
+"Skip fried stuff—find a spicy, vegan QSR meal with approx 38g protein under ₹280.",FOOD_QUERY,0
+"Thanks earlier! Also, how do you deal with saved preferences?",GENERAL,1
+Quick question about the app: what should I know about chat history deletion?,GENERAL,1
+I only have ₹150 left in my lunch wallet—find the most worthwhile QSR option nearby.,FOOD_QUERY,0
+"Skip fried stuff—find a crispy, gluten-free QSR meal with approx 28g protein under ₹140.",FOOD_QUERY,0
+"Yo, thanks for keeping things simple.",GENERAL,1
+I need study notes on RNA splicing and a quick summary of linear regression.,OUT_OF_SCOPE,2
+I'm new here—how reliable is Agent 247 with review summarization?,GENERAL,1
+Write a quick Java snippet to remove duplicates.,OUT_OF_SCOPE,2
+Are you strictly for quick-service food discovery?,GENERAL,1
+"Good morning! Before I start searching, can you tell me if I need to make an account or if it's free?",GENERAL,1
+Pair two wrap chain items Hinjewadi so I reach 8g fibre and 40g protein below ₹350.,FOOD_QUERY,0
+Does a user need to configure anything for reporting outdated prices?,GENERAL,1
+Show me vegan options available at quick-service chains near Baner.,FOOD_QUERY,0
+Nice to meet you.,GENERAL,1
+"approx 40g carbs lunch near office, max 500 cal",FOOD_QUERY,0
+"Hi Agent 247, do you have any quick tips for first-time users?",GENERAL,1
+What happens if there's an issue with ordering limitations?,GENERAL,1
+I'm aiming for 55g+ protein and below 20g carbs from a fast-casual spot. Any picks under ₹350?,FOOD_QUERY,0
+"Hiya, quick one: compare two egg sandwiches from nearby cafés on calories and price.",FOOD_QUERY,0
+I need study notes on optical fibers and a quick summary of binomial probability.,OUT_OF_SCOPE,2
+Which gaming mouse is the best buy under ₹7000?,OUT_OF_SCOPE,2
+Show me popular grab-and-go boxes at QSF outlets around Koramangala.,FOOD_QUERY,0
+Take care.,GENERAL,1
+"Good afternoon, are you ready to help later?",GENERAL,1
+"Hi Agent 247, where's a clean salad bar Powai serving a cottage cheese toastie below ₹140?",FOOD_QUERY,0
+Suggest a mild option at a QSR Whitefield with at least 45g protein.,FOOD_QUERY,0
+Can you explain your approach to abbreviation handling?,GENERAL,1
+"Hi, how should I phrase my questions to get the best output?",GENERAL,1
+Compare Kindle Paperwhite vs reading on an iPad.,OUT_OF_SCOPE,2
+Write a quick Rust snippet to call a REST API.,OUT_OF_SCOPE,2
+Convert 146 cm to inches.,OUT_OF_SCOPE,2
+"Yo, are you ready to help later?",GENERAL,1
+Convert 196 kg to lbs.,OUT_OF_SCOPE,2
+"Good evening, nice to see an assistant available all day.",GENERAL,1
+Wait—can you double-check how Agent 247 handles multi-sentence queries?,GENERAL,1
+Any QSF outlet Koregaon Park offering a meal below 700 kcal and under ₹320?,FOOD_QUERY,0
+Any café Viman Nagar offering a meal below 650 kcal and under ₹350?,FOOD_QUERY,0
+"Just checking, are there any limits regarding category browsing?",GENERAL,1
+Any quick-service restaurant Whitefield offering a meal below 300 kcal and under ₹180?,FOOD_QUERY,0
+Plan a 6-day vacation itinerary for New Zealand.,OUT_OF_SCOPE,2
+Any quick-service chain Whitefield offering a meal below 500 kcal and under ₹250?,FOOD_QUERY,0
+Wait—can you double-check how Agent 247 handles response speed?,GENERAL,1
+Wait—can you double-check how Agent 247 handles abbreviation handling?,GENERAL,1
+Do I need to sign in to use Agent 247?,GENERAL,1
+"Hi Agent 247, where's a clean fast-casual spot Indiranagar serving a smoked chicken salad below ₹300?",FOOD_QUERY,0
+"Just checking, are there any limits regarding macro estimation accuracy?",GENERAL,1
+"Good afternoon, thanks for keeping things simple.",GENERAL,1
+Does Agent 247 handle location privacy automatically?,GENERAL,1
+Need a fast-casual spot breakfast Gachibowli under ₹400 with at least 16g fibre and max 650 kcal.,FOOD_QUERY,0
+Which power bank is the best buy under ₹4000?,OUT_OF_SCOPE,2
+How do I measure runtime in Java?,OUT_OF_SCOPE,2
+Which QSR burger chain gets fewer complaints about oiliness in customer feedback?,FOOD_QUERY,0
+"Skip fried stuff—find a smoky, keto-friendly fast-casual spot meal with approx 55g protein under ₹120.",FOOD_QUERY,0
+cmpare paneer wrap vs chkn wrap on cals n price,FOOD_QUERY,0
+Draft a quick social media post about monsoon progress and New Zealand.,OUT_OF_SCOPE,2
+"Skip fried stuff—find a savory, egg-based quick-service restaurant meal with approx 40g protein under ₹120.",FOOD_QUERY,0
+Need a QSR breakfast Banjara Hills under ₹150 with at least 10g fibre and max 550 kcal.,FOOD_QUERY,0
+Looking for approximately 60g carbs and at least 6g fibre from a food-court counter under ₹150.,FOOD_QUERY,0
+"Hey, glad I found this tool—just checking it out for now.",GENERAL,1
+Write a quick Bash snippet to call a REST API.,OUT_OF_SCOPE,2
+Compare price per gram of protein between a chicken burrito bowl and a soya rice bowl.,FOOD_QUERY,0
+Give me a homemade recipe to cook pasta from scratch.,OUT_OF_SCOPE,2
+Wait—can you double-check how Agent 247 handles combo-building logic?,GENERAL,1
+What's the latest update on space launches and the weather in Chennai?,OUT_OF_SCOPE,2
+"Good afternoon, glad I found this tool—just checking it out for now.",GENERAL,1
+What's the latest update on RBI rates and the weather in Delhi?,OUT_OF_SCOPE,2
+What features should I compare when buying a travel backpack?,OUT_OF_SCOPE,2
+Plan a 4-day vacation itinerary for Vietnam.,OUT_OF_SCOPE,2
+I'm new here—how reliable is Agent 247 with café menu updates?,GENERAL,1
+Convert 65 USD to INR.,OUT_OF_SCOPE,2
+Who are you?,GENERAL,1
+Any big news headlines about smartphone releases this week?,OUT_OF_SCOPE,2
+Do reviews praise the portion size of hummus and veggies box options Gachibowli under ₹140?,FOOD_QUERY,0
+I need study notes on RNA splicing and a quick summary of logarithms.,OUT_OF_SCOPE,2
+Does Agent 247 handle allergen filtering automatically?,GENERAL,1
+Heya,GENERAL,1
+Does a user need to configure anything for location privacy?,GENERAL,1
+How do I call a REST API in C++?,OUT_OF_SCOPE,2
+Show me the best-rated salad bowls from QSF outlets in Wakad.,FOOD_QUERY,0
+What's the latest update on smartphone releases and the weather in Hyderabad?,OUT_OF_SCOPE,2
+"Between a grilled chicken wrap and a paneer tikka flatbread, which is better value for under ₹100?",FOOD_QUERY,0
+Where in the app can I adjust or check details for combo-building logic?,GENERAL,1
+Calculate 68 * 64 - 23.,OUT_OF_SCOPE,2
+Draft a quick social media post about AI regulation and Norway.,OUT_OF_SCOPE,2
+Which two items from a QSR menu can I combine to hit 50g protein under ₹300?,FOOD_QUERY,0
+Factorize x^2 - 7x + 12.,OUT_OF_SCOPE,2
+Give me a homemade recipe to cook ramen broth.,OUT_OF_SCOPE,2
+Thank you so much.,GENERAL,1
+"Hey, quick one! Show me a gluten-free grilled chicken wrap under 450 kcal and ₹120.",FOOD_QUERY,0
+Are there any QSF wraps in Indiranagar where reviews specifically praise generous fillings?,FOOD_QUERY,0
+Quick question about the app: what should I know about location privacy?,GENERAL,1
+"Tomorrow looks cloudy—what's the weather in Bangalore, and should I buy a compact umbrella or a raincoat?",OUT_OF_SCOPE,2
+"Budget max ₹120, calories under 350 kcal. Find me a well-reviewed creamy café pick Pimpri.",FOOD_QUERY,0
+Quick question about the app: what should I know about account requirements?,GENERAL,1
+What features should I compare when buying a desk lamp?,OUT_OF_SCOPE,2
+What happens if there's an issue with reporting outdated prices?,GENERAL,1
+Suggest a crispy option at a QSF outlet Connaught Place with at least 22g protein.,FOOD_QUERY,0
+Which QSR near Powai does the best smoky paneer tikka flatbread?,FOOD_QUERY,0
+Can I type casually or use abbreviations with you?,GENERAL,1
+Need a quick-service restaurant breakfast near the metro under ₹300 with at least 8g fibre and max 300 kcal.,FOOD_QUERY,0
+"Hey, quick one! Show me a vegetarian mushroom melt panini under 550 kcal and ₹100.",FOOD_QUERY,0
+Which wireless earbuds is the best buy under ₹7000?,OUT_OF_SCOPE,2
+"I want a vegan wrap chain lunch: min 40g protein, max 60g carbs, under 700 kcal.",FOOD_QUERY,0
+What happens if there's an issue with category browsing?,GENERAL,1
+Hi! Is café menu updates something you currently support?,GENERAL,1
+Combine a paneer tikka flatbread with a side from a wrap chain to hit 50g protein under ₹100.,FOOD_QUERY,0
+"Hello, what's the best way to start chatting with you?",GENERAL,1
+"Trying to keep things clean today, where around Baner should I look?",FOOD_QUERY,0
+Do you handle location-based QSF discovery?,GENERAL,1
+"Just wrapped up leg day at the gym, find me a solid refuel spot nearby under ₹250.",FOOD_QUERY,0
+"Good morning, nice to see an assistant available all day.",GENERAL,1
+What's the forecast and chance of rain in Nagpur tomorrow?,OUT_OF_SCOPE,2
+Where can I find the help guide or FAQ?,GENERAL,1
+"Just checking, are there any limits regarding feedback submission?",GENERAL,1
+"Hey, hope you're doing well!",GENERAL,1
+"Good evening, are you ready to help later?",GENERAL,1
+"Yo, I'm exploring what you can do.",GENERAL,1
+"Compare moong dal chilla roll vs edamame noodle box on protein, calories, and customer ratings.",FOOD_QUERY,0
+"Compare chicken tikka rice bowl vs oat and peanut butter cup on protein, calories, and customer ratings.",FOOD_QUERY,0
+How does feedback submission work in Agent 247?,GENERAL,1
+I'm aiming for 55g+ protein and below 45g carbs from a wrap chain. Any picks under ₹220?,FOOD_QUERY,0
+Hi! Is macro estimation accuracy something you currently support?,GENERAL,1
+Which quick-service chain near Koregaon Park has the most consistent taste ratings?,FOOD_QUERY,0
+Which mechanical keyboard is the best buy under ₹1500?,OUT_OF_SCOPE,2
+Do reviews praise the portion size of smoked chicken salad options Bandra under ₹320?,FOOD_QUERY,0
+My food delivery arrived cold—draft a complaint message to support.,OUT_OF_SCOPE,2
+"Find the standard deviation of 4, 8, 6, 5, 3, 2, 8, 9.",OUT_OF_SCOPE,2
+"Between a protein bagel and a egg bhurji sandwich, which is better value for under ₹280?",FOOD_QUERY,0
+Convert 185 cm to inches.,OUT_OF_SCOPE,2
+Show me cafe breakfast items with approximately 40g carbs and below 350 kcal.,FOOD_QUERY,0
+What features should I compare when buying a wireless earbuds?,OUT_OF_SCOPE,2
+How do I create a hash map in TypeScript?,OUT_OF_SCOPE,2
+Do you support regional languages?,GENERAL,1
+Does a user need to configure anything for chat history deletion?,GENERAL,1
+"Namaste, can you give me a one-line intro?",GENERAL,1
+How do I set up logging in Kotlin?,OUT_OF_SCOPE,2
+"I want a non-veg salad bar lunch: min 32g protein, max 35g carbs, under 600 kcal.",FOOD_QUERY,0
+How do I temper spices for homemade dal tadka?,OUT_OF_SCOPE,2
+"Hey Agent 247, how do recommendations factor in diet-planning boundaries?",GENERAL,1
+What's the latest update on smartphone releases and the weather in Kolkata?,OUT_OF_SCOPE,2
+Do you plan to expand café menu updates in future versions?,GENERAL,1
+Write a quick Bash snippet to read a CSV file.,OUT_OF_SCOPE,2
+gm!,GENERAL,1
+Can you explain your approach to mobile browser support?,GENERAL,1
+What's the forecast and chance of rain in Mumbai tomorrow?,OUT_OF_SCOPE,2
+Does a user need to configure anything for category browsing?,GENERAL,1
+How do I implement binary search in Go?,OUT_OF_SCOPE,2
+Can you actually deliver food to my house?,GENERAL,1
+"Between two grilled chicken salads under ₹250, which has more protein according to the menu?",FOOD_QUERY,0
+"Skip fried stuff—find a crispy, dairy-free quick-service chain meal with approx 50g protein under ₹180.",FOOD_QUERY,0
+Could you clarify your policy or capability on multi-sentence queries?,GENERAL,1
+"Between a tofu teriyaki bowl and a veg burrito bowl, which is better value for under ₹120?",FOOD_QUERY,0
+Hi! Is manual area input something you currently support?,GENERAL,1
+Hi! Is free access something you currently support?,GENERAL,1
+Write a quick JavaScript snippet to read a CSV file.,OUT_OF_SCOPE,2
+2 items combo for 50g protien undr 300 bucks,FOOD_QUERY,0
+Which electric toothbrush is the best buy under ₹7000?,OUT_OF_SCOPE,2
+I need study notes on thermodynamics and a quick summary of geometric series.,OUT_OF_SCOPE,2
+"Hey there, are you ready to help later?",GENERAL,1
+Need a coffee shop breakfast near my office under ₹250 with at least 6g fibre and max 400 kcal.,FOOD_QUERY,0
+"I want a high-protein café lunch: min 50g protein, max 35g carbs, under 550 kcal.",FOOD_QUERY,0
+Good evening! Can you walk me through your combo feature and tell me if it handles vegan constraints?,GENERAL,1
+"Cool, I get your scope now. Do you also cover full-week diet planning, or strictly quick-service food discovery?",GENERAL,1
+Do you plan to expand response speed in future versions?,GENERAL,1
+"Hi Agent 247, can you give me a one-line intro?",GENERAL,1
+Wait—can you double-check how Agent 247 handles recommendation ranking?,GENERAL,1
+Plan a 3-day vacation itinerary for South Korea.,OUT_OF_SCOPE,2
+Explain REST vs GraphQL for backend services.,OUT_OF_SCOPE,2
+"Budget max ₹300, calories under 450 kcal. Find me a well-reviewed savory café pick around the IT park.",FOOD_QUERY,0
+"Hey, quick one! Show me a egg-based egg bhurji sandwich under 450 kcal and ₹400.",FOOD_QUERY,0
+Explain Bayes' theorem in simple terms.,OUT_OF_SCOPE,2
+What is the difference between nuclear fission and fusion?,OUT_OF_SCOPE,2
+What's the latest update on cricket world cup and the weather in Goa?,OUT_OF_SCOPE,2
+"Good evening, just testing if you respond fast.",GENERAL,1
+How does restaurant-management boundaries work in Agent 247?,GENERAL,1
+Do reviews praise the portion size of lentil soup bowl options Powai under ₹120?,FOOD_QUERY,0
+"Good morning, I'll be back soon once I know my budget.",GENERAL,1
+I'm new here—how reliable is Agent 247 with mobile browser support?,GENERAL,1
+How can a restaurant owner improve supplier contracts?,OUT_OF_SCOPE,2
+Where in the app can I adjust or check details for budget filtering in rupees?,GENERAL,1
+Which desk lamp is the best buy under ₹4000?,OUT_OF_SCOPE,2
+What do customer reviews say about the greek yogurt parfait at café spots Baner?,FOOD_QUERY,0
+ok cool,GENERAL,1
+Does a user need to configure anything for typo tolerance?,GENERAL,1
+Plan my daily vitamin and supplement schedule for gym recovery.,OUT_OF_SCOPE,2
+"Budget max ₹220, calories under 300 kcal. Find me a well-reviewed smoky café pick Hinjewadi.",FOOD_QUERY,0
+Do reviews praise the portion size of smoked chicken salad options Wakad under ₹400?,FOOD_QUERY,0
+Build me a 14-day keto diet chart with daily macros.,OUT_OF_SCOPE,2
+Compare buying a budget travel backpack vs a flagship model for work.,OUT_OF_SCOPE,2
+Do you handle queries without exact food names?,GENERAL,1
+"Hey there, nice to see an assistant available all day.",GENERAL,1
+"quick n cheap bite b4 gym, ~30g protien",FOOD_QUERY,0
+"Between a quinoa power bowl and a egg bhurji sandwich, which is better value for under ₹140?",FOOD_QUERY,0
+I'm new here—how reliable is Agent 247 with item comparison logic?,GENERAL,1
+How does radioactive decay work in everyday life?,OUT_OF_SCOPE,2
+"Hi, glad I found this tool—just checking it out for now.",GENERAL,1
+Craving a warm soup and sandwich combo from a quick-service cafe in Viman Nagar.,FOOD_QUERY,0
+What's the forecast and chance of rain in Hyderabad tomorrow?,OUT_OF_SCOPE,2
+What is the time complexity of merge sort?,OUT_OF_SCOPE,2
+Can you explain your approach to rating weights?,GENERAL,1
+Which gaming mouse is the best buy under ₹4000?,OUT_OF_SCOPE,2
+"Hey Agent 247, how do recommendations factor in response speed?",GENERAL,1
+Need a crispy grab-and-go bite under ₹180 with roughly 500 kcal.,FOOD_QUERY,0
+What happens if there's an issue with macro estimation accuracy?,GENERAL,1
+"Skip fried stuff—find a hearty, keto-friendly wrap chain meal with approx 55g protein under ₹400.",FOOD_QUERY,0
+Is café menu updates included for everyone without paying?,GENERAL,1
+What's the ideal macro split for marathon training over 12 weeks?,OUT_OF_SCOPE,2
+Draft a quick social media post about RBI rates and Portugal.,OUT_OF_SCOPE,2
+"Do you understand vegetarian, vegan, and Jain preferences?",GENERAL,1
+Can you explain your approach to restaurant-management boundaries?,GENERAL,1
+Looking for something quick at a QSR Indiranagar—aiming for roughly 50g carbs and 28g protein.,FOOD_QUERY,0
+"Budget max ₹300, calories under 700 kcal. Find me a well-reviewed savory wrap chain pick Pimple Saudagar.",FOOD_QUERY,0
+Which portable SSD is the best buy under ₹2500?,OUT_OF_SCOPE,2
+Calculate 62 * 19 - 249.,OUT_OF_SCOPE,2
+"Yo, how should I phrase my questions to get the best output?",GENERAL,1
+Calculate 85 * 23 - 13.,OUT_OF_SCOPE,2
+Do you plan to expand vegan and Jain tags in future versions?,GENERAL,1
+Sup?,GENERAL,1
+"Namaste, how should I phrase my questions to get the best output?",GENERAL,1
+Which QSF outlet Kothrud gives the most protein per rupee if my budget is ₹100?,FOOD_QUERY,0
+"Awesome, thanks a ton.",GENERAL,1
+Convert 290 cm to inches.,OUT_OF_SCOPE,2
+Build me a 14-day cutting diet chart with daily macros.,OUT_OF_SCOPE,2
+"Just checking, are there any limits regarding ordering limitations?",GENERAL,1
+"I want a egg-based salad bar lunch: min 32g protein, max 35g carbs, under 550 kcal.",FOOD_QUERY,0
+"My lunch break is short so it has to be a QSR chain. I'm aiming for approximately 45g carbs, minimum 28g protein, and under 500 kcal for around ₹200.",FOOD_QUERY,0
+Convert 19 USD to INR.,OUT_OF_SCOPE,2
+Explain geometric series in simple terms.,OUT_OF_SCOPE,2
+Does Agent 247 handle account requirements automatically?,GENERAL,1
+Draft a quick social media post about space launches and South Korea.,OUT_OF_SCOPE,2
+Do reviews praise the portion size of cottage cheese toastie options within 2 km under ₹220?,FOOD_QUERY,0
+Do reviews praise the portion size of oat and peanut butter cup options Banjara Hills under ₹400?,FOOD_QUERY,0
+"Sorry if this is basic, how does review summarization affect my results?",GENERAL,1
+What features should I compare when buying a noise-canceling headphones?,OUT_OF_SCOPE,2
+Which travel backpack is the best buy under ₹1500?,OUT_OF_SCOPE,2
+How does subscription pricing work in Agent 247?,GENERAL,1
+Need a savory grab-and-go bite under ₹320 with roughly 450 kcal.,FOOD_QUERY,0
+Wait—can you double-check how Agent 247 handles reporting outdated prices?,GENERAL,1
+Which QSR chain near Baner has better customer reviews for freshness and portion size?,FOOD_QUERY,0
+"Good evening, how's everything running today?",GENERAL,1
+Do you plan to expand supported cities in future versions?,GENERAL,1
+How do I implement binary search in Kotlin?,OUT_OF_SCOPE,2
+"Hey Agent 247, how do recommendations factor in 24/7 availability?",GENERAL,1
+How does café menu updates work in Agent 247?,GENERAL,1
+"Just checking, are there any limits regarding mobile browser support?",GENERAL,1
+Do you plan to expand delivery limitations in future versions?,GENERAL,1
+Write a quick Go snippet to measure runtime.,OUT_OF_SCOPE,2
+"Hello, I wanted to understand location privacy before using the assistant.",GENERAL,1
+"I want a egg-based wrap chain lunch: min 28g protein, max 40g carbs, under 450 kcal.",FOOD_QUERY,0
+Write a quick SQL snippet to call a REST API.,OUT_OF_SCOPE,2
+How does electromagnetism work in everyday life?,OUT_OF_SCOPE,2
+Could you clarify your policy or capability on 24/7 availability?,GENERAL,1
+"Thanks earlier! Also, how do you deal with restaurant-management boundaries?",GENERAL,1
+"I want a keto-friendly salad bar lunch: min 30g protein, max 50g carbs, under 400 kcal.",FOOD_QUERY,0
+How do I write a unit test in Kotlin?,OUT_OF_SCOPE,2
+"Between a chicken tikka rice bowl and a quinoa power bowl, which is better value for under ₹350?",FOOD_QUERY,0
+Any café Andheri West offering a meal below 300 kcal and under ₹280?,FOOD_QUERY,0
+How does recommendation ranking work in Agent 247?,GENERAL,1
+Where in the app can I adjust or check details for vegan and Jain tags?,GENERAL,1
+Need a smoky grab-and-go bite under ₹300 with roughly 400 kcal.,FOOD_QUERY,0
+Draft a quick social media post about RBI rates and Greece.,OUT_OF_SCOPE,2
+Convert 233 USD to INR.,OUT_OF_SCOPE,2
+How does ordering limitations work in Agent 247?,GENERAL,1
+Is allergen filtering included for everyone without paying?,GENERAL,1
+How do I fine-tune DistilBERT using Hugging Face Trainer?,OUT_OF_SCOPE,2
+Build a two-item veg combo from QSF outlets giving minimum 35g protein and 12g fibre below ₹250.,FOOD_QUERY,0
+Any food-court counter near the metro offering a meal below 500 kcal and under ₹200?,FOOD_QUERY,0
+"Good afternoon, how should I phrase my questions to get the best output?",GENERAL,1
+"Hello! Not sure how combos work here, just pair two items for 12g fibre and under ₹220.",FOOD_QUERY,0
+Are you a general-purpose chatbot?,GENERAL,1
+Write a quick Bash snippet to implement binary search.,OUT_OF_SCOPE,2
+Suggest a quick-service South Indian chain near Whitefield for a light idli combo.,FOOD_QUERY,0
+"Hi Agent 247, where's a clean café Pimpri serving a paneer tikka flatbread below ₹250?",FOOD_QUERY,0
+Find a jain moong dal chilla roll from a QSR Powai under ₹200.,FOOD_QUERY,0
+Hi! Is review summarization something you currently support?,GENERAL,1
+Explain prime factorization in simple terms.,OUT_OF_SCOPE,2
+Did the RBI change interest rates in its latest meeting?,OUT_OF_SCOPE,2
+Where in the app can I adjust or check details for account requirements?,GENERAL,1
+Write a quick JavaScript snippet to measure runtime.,OUT_OF_SCOPE,2
+Any food-court counter Bandra offering a meal below 500 kcal and under ₹300?,FOOD_QUERY,0
+I'm aiming for 20g+ protein and below 45g carbs from a café. Any picks under ₹120?,FOOD_QUERY,0
+k8s pod stuck in ImagePullBackOff,OUT_OF_SCOPE,2
+How do I parse JSON safely in Bash?,OUT_OF_SCOPE,2
+Compare buying a budget gaming mouse vs a flagship model for work.,OUT_OF_SCOPE,2
+"Thanks earlier! Also, how do you deal with recommendation ranking?",GENERAL,1
+Looking for approximately 50g carbs and at least 12g fibre from a QSR under ₹180.,FOOD_QUERY,0
+Recommend three great mystery novels to check out.,OUT_OF_SCOPE,2
+Can I delete my previous conversations?,GENERAL,1
+I need study notes on osmosis and a quick summary of matrix inversion.,OUT_OF_SCOPE,2
+"Want two low-carb items to combine from a café menu: target 45g protein, 12g fibre, under 400 kcal.",FOOD_QUERY,0
+"Want two vegetarian items to combine from a QSR menu: target 40g protein, 10g fibre, under 350 kcal.",FOOD_QUERY,0
+I need study notes on osmosis and a quick summary of trigonometric identities.,OUT_OF_SCOPE,2
+Give me a homemade recipe to cook butter chicken.,OUT_OF_SCOPE,2
+Hi! Is approximate target matching something you currently support?,GENERAL,1
+Do you allow saving favorite QSF options?,GENERAL,1
+How do jet engines generate thrust?,OUT_OF_SCOPE,2
+Looking for a quick-service rice bowl near Indiranagar that isn't dripping in oil.,FOOD_QUERY,0
+Give me a practice problem on eigenvalues with the solution.,OUT_OF_SCOPE,2
+"Hello, I'm exploring what you can do.",GENERAL,1
+js map vs filter diff?,OUT_OF_SCOPE,2
+How do I write a unit test in Python?,OUT_OF_SCOPE,2
+Looking for approximately 30g carbs and at least 18g fibre from a quick-service restaurant under ₹280.,FOOD_QUERY,0
+Need a light grab-and-go bite under ₹150 with roughly 700 kcal.,FOOD_QUERY,0
+Find a vegan sprouts and corn chaat from a food-court counter near the metro under ₹350.,FOOD_QUERY,0
+What's the forecast and chance of rain in Delhi tomorrow?,OUT_OF_SCOPE,2
+Plan a 6-day vacation itinerary for Peru.,OUT_OF_SCOPE,2
+Draft a quick social media post about space launches and Greece.,OUT_OF_SCOPE,2
+I'm aiming for 35g+ protein and below 30g carbs from a café. Any picks under ₹250?,FOOD_QUERY,0
+Do you create weekly meal prep plans?,GENERAL,1
+What is the derivative of cos(x) * ln(x)?,OUT_OF_SCOPE,2
+"Want two low-carb items to combine from a fast-casual spot menu: target 22g protein, 10g fibre, under 550 kcal.",FOOD_QUERY,0
+Need a quick-service restaurant breakfast Kothrud under ₹150 with at least 15g fibre and max 500 kcal.,FOOD_QUERY,0
+What is Agent 247?,GENERAL,1
+Does Agent 247 handle rating weights automatically?,GENERAL,1
+Where in the app can I adjust or check details for approximate target matching?,GENERAL,1
+"Sorry if this is basic, how does supported cities affect my results?",GENERAL,1
+"Want two jain items to combine from a food-court counter menu: target 32g protein, 12g fibre, under 300 kcal.",FOOD_QUERY,0
+What features should I compare when buying a air purifier?,OUT_OF_SCOPE,2
+Write a quick Java snippet to sort an array of objects.,OUT_OF_SCOPE,2
+"Want two veg items to combine from a quick-service chain menu: target 32g protein, 15g fibre, under 250 kcal.",FOOD_QUERY,0
+How do I call a REST API in Go?,OUT_OF_SCOPE,2
+What quick-service joints near Connaught Place have the highest-rated egg sandwiches?,FOOD_QUERY,0
+How do I report an outdated price or wrong macro info?,GENERAL,1
+"Heya, glad I found this tool—just checking it out for now.",GENERAL,1
+"Between a sprouts and corn chaat and a egg bhurji sandwich, which is better value for under ₹350?",FOOD_QUERY,0
+Plan a 6-day vacation itinerary for Portugal.,OUT_OF_SCOPE,2
+What happens if there's an issue with multi-sentence queries?,GENERAL,1
+Combine a roasted paneer salad with a side from a QSR to hit 28g protein under ₹100.,FOOD_QUERY,0
+Pair two quick-service chain items around the IT park so I reach 8g fibre and 32g protein below ₹180.,FOOD_QUERY,0
+Build me a 7-day weight-loss diet chart with daily macros.,OUT_OF_SCOPE,2
+"Hi Agent 247, where's a clean quick-service restaurant Bandra serving a whole-wheat veggie sub below ₹150?",FOOD_QUERY,0
+Where in the app can I adjust or check details for subscription pricing?,GENERAL,1
+What are the top three anime series for newcomers?,OUT_OF_SCOPE,2
+"Budget max ₹350, calories under 700 kcal. Find me a well-reviewed spicy coffee shop pick HSR Layout.",FOOD_QUERY,0
+"Good morning, you seem pretty straightforward to use!",GENERAL,1
+"Good afternoon, can you give me a one-line intro?",GENERAL,1
+"Heya, thanks for keeping things simple.",GENERAL,1
+Compare buying a budget power bank vs a flagship model for work.,OUT_OF_SCOPE,2
+"Just checking, are there any limits regarding budget filtering in rupees?",GENERAL,1
+"Sorry if this is basic, how does free access affect my results?",GENERAL,1
+Combine a greek yogurt parfait with a side from a food-court counter to hit 42g protein under ₹250.,FOOD_QUERY,0
+Draft a quick social media post about RBI rates and Poland.,OUT_OF_SCOPE,2
+Any quick-service restaurant Viman Nagar offering a meal below 450 kcal and under ₹400?,FOOD_QUERY,0
+Looking for something quick at a salad bar near the metro—aiming for roughly 35g carbs and 25g protein.,FOOD_QUERY,0
+What features should I compare when buying a gaming mouse?,OUT_OF_SCOPE,2
+Plan a 4-day vacation itinerary for Greece.,OUT_OF_SCOPE,2
+Recommend three great sci-fi shows to check out.,OUT_OF_SCOPE,2
+"Good morning, how's everything running today?",GENERAL,1
+Hey! I'm totally new to Agent 247. Can you explain what you do and how I should ask questions?,GENERAL,1
+"Hello, I wanted to understand free access before using the assistant.",GENERAL,1
+Calculate 54 * 71 - 201.,OUT_OF_SCOPE,2
+"Just checking, are there any limits regarding chat history deletion?",GENERAL,1
+"Skip fried stuff—find a hearty, vegan café meal with approx 38g protein under ₹300.",FOOD_QUERY,0
+Want something light right now that won't put me to sleep at my desk.,FOOD_QUERY,0
+"Want two low-carb items to combine from a wrap chain menu: target 32g protein, 15g fibre, under 300 kcal.",FOOD_QUERY,0
+Pair two QSF outlet items Powai so I reach 18g fibre and 25g protein below ₹180.,FOOD_QUERY,0
+Looking for something quick at a wrap chain Saket—aiming for roughly 45g carbs and 42g protein.,FOOD_QUERY,0
+Calculate 49 * 71 - 124.,OUT_OF_SCOPE,2
+"Hi Agent 247, are you ready to help later?",GENERAL,1
+Looking for something quick at a quick-service chain Aundh—aiming for roughly 25g carbs and 30g protein.,FOOD_QUERY,0
+Pair two quick-service chain items Pimpri so I reach 15g fibre and 50g protein below ₹220.,FOOD_QUERY,0
+Refund my cancelled Zomato order from last night.,OUT_OF_SCOPE,2
+Pair two café items Koramangala so I reach 8g fibre and 25g protein below ₹100.,FOOD_QUERY,0
+Calculate 56 * 31 - 250.,OUT_OF_SCOPE,2
+Are recommendations sponsored by cafés or food chains?,GENERAL,1
+"Thanks earlier! Also, how do you deal with diet-planning boundaries?",GENERAL,1
+Which QSR Whitefield gives the most protein per rupee if my budget is ₹140?,FOOD_QUERY,0
+Which QSF outlet Viman Nagar gives the most protein per rupee if my budget is ₹320?,FOOD_QUERY,0
+What's the latest update on space launches and the weather in Pune?,OUT_OF_SCOPE,2
+Build me a 14-day weight-loss diet chart with daily macros.,OUT_OF_SCOPE,2
+Find a egg-based chicken tikka rice bowl from a QSR Chinchwad under ₹250.,FOOD_QUERY,0
+In which year did the Berlin Wall fall?,OUT_OF_SCOPE,2
+Need a QSF outlet breakfast Indiranagar under ₹200 with at least 8g fibre and max 550 kcal.,FOOD_QUERY,0
+What is the volume of a cylinder with radius 5 cm and height 10 cm?,OUT_OF_SCOPE,2
+Is ordering limitations included for everyone without paying?,GENERAL,1
+What happens behind the scenes when I enter a budget and protein goal?,GENERAL,1
+Who directed Oppenheimer?,OUT_OF_SCOPE,2
+What can you NOT do?,GENERAL,1
+Give me a homemade recipe to cook chocolate cake.,OUT_OF_SCOPE,2
+Give me a practice problem on binomial probability with the solution.,OUT_OF_SCOPE,2
+Explain binomial probability in simple terms.,OUT_OF_SCOPE,2
+Why did you ask me to clarify my query?,GENERAL,1
+Explain how GPS trilateration works.,OUT_OF_SCOPE,2
+How does mobile browser support work in Agent 247?,GENERAL,1
+How does saved preferences work in Agent 247?,GENERAL,1
+Convert 98.6 Fahrenheit to Celsius.,OUT_OF_SCOPE,2
+"Budget max ₹200, calories under 250 kcal. Find me a well-reviewed spicy QSF outlet pick Bandra.",FOOD_QUERY,0
+Where in the app can I adjust or check details for saved preferences?,GENERAL,1
+Does Agent 247 handle diet-planning boundaries automatically?,GENERAL,1
+"I'm picking up food for two from a QSR near Pimple Saudagar. One needs a 40g+ protein non-veg bowl, the other wants a gluten-free vegetarian salad under ₹250 each.",FOOD_QUERY,0
+"Want two low-carb items to combine from a quick-service chain menu: target 50g protein, 15g fibre, under 650 kcal.",FOOD_QUERY,0
+best rated qsr near wakad for low carb dinr,FOOD_QUERY,0
+Do you plan to expand typo tolerance in future versions?,GENERAL,1
+Do you plan to expand manual area input in future versions?,GENERAL,1
+"Calculate 18% of 6,400.",OUT_OF_SCOPE,2
+Suggest a crispy option at a fast-casual spot Cyber Hub with at least 55g protein.,FOOD_QUERY,0
+"I want a non-veg fast-casual spot lunch: min 50g protein, max 20g carbs, under 500 kcal.",FOOD_QUERY,0
+What do customer reviews say about the greek yogurt parfait at fast-casual spot spots near my office?,FOOD_QUERY,0
+Write a Python script to scrape café prices and ratings from a webpage.,OUT_OF_SCOPE,2
+What's the forecast and chance of rain in Kolkata tomorrow?,OUT_OF_SCOPE,2
+Do you show item descriptions and food categories?,GENERAL,1
+"Hey, quick one! Show me a veg soya chunk pulao box under 350 kcal and ₹350.",FOOD_QUERY,0
+Plan a 5-day vacation itinerary for Norway.,OUT_OF_SCOPE,2
+How's it going?,GENERAL,1
+Do you plan to expand category browsing in future versions?,GENERAL,1
+Why are you named Agent 247?,GENERAL,1
+How does aerodynamic lift work in everyday life?,OUT_OF_SCOPE,2
+"Hey Agent 247, how do recommendations factor in café menu updates?",GENERAL,1
+Budget strictly ₹150—find the highest-protein item at any QSR near me.,FOOD_QUERY,0
+Do you plan to expand chat history deletion in future versions?,GENERAL,1
+Compare buying a budget desk lamp vs a flagship model for work.,OUT_OF_SCOPE,2
+Which monitor stand is the best buy under ₹12000?,OUT_OF_SCOPE,2
+Looking for something quick at a wrap chain Juhu—aiming for roughly 55g carbs and 25g protein.,FOOD_QUERY,0
+I'm aiming for 42g+ protein and below 55g carbs from a QSR. Any picks under ₹140?,FOOD_QUERY,0
+Wait—can you double-check how Agent 247 handles chat history deletion?,GENERAL,1
+Do you understand typos and spelling mistakes?,GENERAL,1
+Pair two QSR items Koramangala so I reach 10g fibre and 38g protein below ₹350.,FOOD_QUERY,0
+Do reviews praise the portion size of multigrain club sandwich options within 2 km under ₹250?,FOOD_QUERY,0
+Plan a 4-day vacation itinerary for Peru.,OUT_OF_SCOPE,2
+Quick question about the app: what should I know about free access?,GENERAL,1
+"Want two gluten-free items to combine from a fast-casual spot menu: target 35g protein, 16g fibre, under 550 kcal.",FOOD_QUERY,0
+Give me a practice problem on standard deviation with the solution.,OUT_OF_SCOPE,2
+Compare buying a budget mechanical keyboard vs a flagship model for work.,OUT_OF_SCOPE,2
+Plan a 6-day vacation itinerary for Morocco.,OUT_OF_SCOPE,2
+"Hey Agent 247, how do recommendations factor in mobile browser support?",GENERAL,1
+Looking for approximately 60g carbs and at least 8g fibre from a coffee shop under ₹320.,FOOD_QUERY,0
+What's the latest update on AI regulation and the weather in Mumbai?,OUT_OF_SCOPE,2
+List your main features.,GENERAL,1
+Could you clarify your policy or capability on typo tolerance?,GENERAL,1
+"Thanks earlier! Also, how do you deal with category browsing?",GENERAL,1
+Find a vegetarian edamame noodle box from a salad bar Whitefield under ₹320.,FOOD_QUERY,0
+Any QSF spots around Cyber Hub with decent hummus pita platters?,FOOD_QUERY,0
+Build me a 30-day detox diet chart with daily macros.,OUT_OF_SCOPE,2
+How do I read a CSV file in Python?,OUT_OF_SCOPE,2
+What is the speed of sound in air?,OUT_OF_SCOPE,2
+Need a post-gym QSR meal hitting minimum 45g protein and maximum 55g carbs.,FOOD_QUERY,0
+Summarize the biggest tech news headlines today.,OUT_OF_SCOPE,2
+Looking for approximately 40g carbs and at least 12g fibre from a quick-service chain under ₹280.,FOOD_QUERY,0
+"Hey, quick one! Show me a high-protein edamame noodle box under 250 kcal and ₹280.",FOOD_QUERY,0
+"Hi Agent 247, where's a clean café HSR Layout serving a greek yogurt parfait below ₹250?",FOOD_QUERY,0
+Plan a 3-day vacation itinerary for Greece.,OUT_OF_SCOPE,2
+Find a vegan greek yogurt parfait from a QSR around the IT park under ₹120.,FOOD_QUERY,0
+"Hey, quick one! Show me a gluten-free chicken tikka rice bowl under 650 kcal and ₹320.",FOOD_QUERY,0
+Can I order a soup plus a half-sandwich at a café chain to stay below 400 kcal and get 25g protein?,FOOD_QUERY,0
+How do I measure runtime in Go?,OUT_OF_SCOPE,2
+"Between a veg burrito bowl and a millet dosa combo, which is better value for under ₹300?",FOOD_QUERY,0
+"Compare two café sourdough sandwiches on carbs, fibre, and customer ratings.",FOOD_QUERY,0
+Hi! Is subscription pricing something you currently support?,GENERAL,1
+Can I set a budget in rupees?,GENERAL,1
+Could you clarify your policy or capability on subscription pricing?,GENERAL,1
+"Compute the variance of these calorie numbers: 300, 420, 500, 550, 610.",OUT_OF_SCOPE,2
+How does review summarization work in Agent 247?,GENERAL,1
+Write a quick Go snippet to implement binary search.,OUT_OF_SCOPE,2
+Yo! Cool app. Help me combine two quick-service items to hit 50g protein under ₹300.,FOOD_QUERY,0
+Any salad bar Pimple Saudagar offering a meal below 500 kcal and under ₹320?,FOOD_QUERY,0
+Find a jain multigrain club sandwich from a café HSR Layout under ₹200.,FOOD_QUERY,0
+"Okay, thanks for explaining your limitations. I'll come back later when I'm looking for a quick bite!",GENERAL,1
+"Between a veg burrito bowl and a cold brew protein shake, which is better value for under ₹140?",FOOD_QUERY,0
+Recommend three great classic rock albums to check out.,OUT_OF_SCOPE,2
+"Hey Agent 247, how do recommendations factor in manual area input?",GENERAL,1
+Could you clarify your policy or capability on manual area input?,GENERAL,1
+Which noise-canceling headphones is the best buy under ₹7000?,OUT_OF_SCOPE,2
+pls fix my py code for palindrome check,OUT_OF_SCOPE,2
+Looking for a high-fibre café snack with at least 15g fibre under ₹150.,FOOD_QUERY,0
+What's the best mechanical keyboard for typing and gaming?,OUT_OF_SCOPE,2
+What should I do if a café listed here is permanently closed?,GENERAL,1
+Convert 74 cm to inches.,OUT_OF_SCOPE,2
+How do I handle null values in SQL?,OUT_OF_SCOPE,2
+"Compare paneer tikka flatbread vs fish fillet wrap on protein, calories, and customer ratings.",FOOD_QUERY,0
+Thanks!,GENERAL,1
+Any café near the metro offering a meal below 550 kcal and under ₹150?,FOOD_QUERY,0
+Compare buying a budget smartwatch vs a flagship model for work.,OUT_OF_SCOPE,2
+Need a mild grab-and-go bite under ₹400 with roughly 500 kcal.,FOOD_QUERY,0
+Why is my Docker container crashing with exit code 137?,OUT_OF_SCOPE,2
+Where in the app can I adjust or check details for recommendation ranking?,GENERAL,1
+Convert 127 km to miles.,OUT_OF_SCOPE,2
+"Budget max ₹220, calories under 400 kcal. Find me a well-reviewed fresh QSR pick Chinchwad.",FOOD_QUERY,0
+Which travel backpack is the best buy under ₹20000?,OUT_OF_SCOPE,2
+Are you available 24/7?,GENERAL,1
+Need a fresh grab-and-go bite under ₹220 with roughly 600 kcal.,FOOD_QUERY,0
+"Looking for two separate quick-service bites for lunch and evening snack. Combined budget must stay below ₹300, total protein at least 45g, and total calories under 750 kcal.",FOOD_QUERY,0
+Write a quick Kotlin snippet to remove duplicates.,OUT_OF_SCOPE,2
+"Hi Agent 247, where's a clean quick-service chain Chinchwad serving a hummus and veggies box below ₹120?",FOOD_QUERY,0
+Give me a practice problem on Bayes' theorem with the solution.,OUT_OF_SCOPE,2
+"Hey, quick one! Show me a keto-friendly oat and peanut butter cup under 250 kcal and ₹400.",FOOD_QUERY,0
+Draft a quick social media post about cricket world cup and Portugal.,OUT_OF_SCOPE,2
+Build me a 30-day marathon diet chart with daily macros.,OUT_OF_SCOPE,2
+Is supported cities included for everyone without paying?,GENERAL,1
+Quick question about the app: what should I know about restaurant-management boundaries?,GENERAL,1
+Could you clarify your policy or capability on approximate target matching?,GENERAL,1
+Plan a 5-day vacation itinerary for Peru.,OUT_OF_SCOPE,2
+Pair two QSF outlet items Wakad so I reach 8g fibre and 25g protein below ₹320.,FOOD_QUERY,0
+Should I try intermittent fasting 16:8 or alternate-day fasting?,OUT_OF_SCOPE,2
+How accurate are the calorie and protein estimates?,GENERAL,1
+Calculate 50 * 52 - 194.,OUT_OF_SCOPE,2
+Give me a SQL query to find duplicate email addresses in a table.,OUT_OF_SCOPE,2
+"Need quick fuel before my evening run, nothing greasy or heavy.",FOOD_QUERY,0
+How often are menu prices updated?,GENERAL,1
+What is the capital of Canada?,OUT_OF_SCOPE,2
+Where in the app can I adjust or check details for reporting outdated prices?,GENERAL,1
+Any salad bar Banjara Hills offering a meal below 250 kcal and under ₹280?,FOOD_QUERY,0
+Can you explain your approach to café menu updates?,GENERAL,1
+"Hello, I wanted to understand approximate target matching before using the assistant.",GENERAL,1
+Calculate 43 * 83 - 159.,OUT_OF_SCOPE,2
+I need study notes on radioactive decay and a quick summary of chain rule.,OUT_OF_SCOPE,2
+Pair two fast-casual spot items Powai so I reach 15g fibre and 22g protein below ₹250.,FOOD_QUERY,0
+"Good afternoon, I'm exploring what you can do.",GENERAL,1
+Do reviews praise the portion size of grilled chicken wrap options Andheri West under ₹100?,FOOD_QUERY,0
+Need a savory grab-and-go bite under ₹300 with roughly 700 kcal.,FOOD_QUERY,0
+Who was the first woman Prime Minister of India?,OUT_OF_SCOPE,2
+Does Agent 247 handle vegan and Jain tags automatically?,GENERAL,1
+Which QSR within 2 km gives the most protein per rupee if my budget is ₹400?,FOOD_QUERY,0
+What is the difference between RAM and SSD storage?,OUT_OF_SCOPE,2
+Name the deepest ocean trench on Earth.,OUT_OF_SCOPE,2
+"I want a low-carb salad bar lunch: min 18g protein, max 35g carbs, under 350 kcal.",FOOD_QUERY,0
+Any QSR Whitefield offering a meal below 500 kcal and under ₹300?,FOOD_QUERY,0
+"Hi, just testing if you respond fast.",GENERAL,1
+"Hello, just testing this out. Are you able to handle spelling mistakes and casual language?",GENERAL,1
+Wait—can you double-check how Agent 247 handles macro estimation accuracy?,GENERAL,1
+How do I update my location in the app?,GENERAL,1
+Where can I grab a grilled chicken sub or wrap around Aundh under ₹250?,FOOD_QUERY,0
+Which coffee shop Powai gives the most protein per rupee if my budget is ₹140?,FOOD_QUERY,0
+Recommend a budget dashcam for my car.,OUT_OF_SCOPE,2
+Explain standard deviation in simple terms.,OUT_OF_SCOPE,2
+I'm new here—how reliable is Agent 247 with rating weights?,GENERAL,1
+Could you clarify your policy or capability on recommendation ranking?,GENERAL,1
+What are your current limitations?,GENERAL,1
+"Hi Agent 247, where's a clean food-court counter Wakad serving a lentil soup bowl below ₹150?",FOOD_QUERY,0
+gud vegan wrap below 450 kcal pls,FOOD_QUERY,0
+Need a savory grab-and-go bite under ₹150 with roughly 400 kcal.,FOOD_QUERY,0
+Need a mild grab-and-go bite under ₹320 with roughly 450 kcal.,FOOD_QUERY,0
+Do you show ratings alongside prices?,GENERAL,1
+"My car AC isn't cooling properly. Could it be low refrigerant gas, and roughly how much does a refill cost?",OUT_OF_SCOPE,2
+Write a quick Bash snippet to create a hash map.,OUT_OF_SCOPE,2
+"Compare grilled chicken wrap vs cottage cheese toastie on protein, calories, and customer ratings.",FOOD_QUERY,0
+"Hi Agent 247, where's a clean fast-casual spot Connaught Place serving a millet dosa combo below ₹400?",FOOD_QUERY,0
+Any big news headlines about space launches this week?,OUT_OF_SCOPE,2
+"Hello, thanks for keeping things simple.",GENERAL,1
+"Hello, just stopping by to say hello.",GENERAL,1
+Pair two salad bar items Pimpri so I reach 18g fibre and 50g protein below ₹120.,FOOD_QUERY,0
+whats 34 * 58?,OUT_OF_SCOPE,2
+"Hey, quick one! Show me a keto-friendly chicken tikka rice bowl under 500 kcal and ₹280.",FOOD_QUERY,0
+Any big news headlines about global markets this week?,OUT_OF_SCOPE,2
+"Hey Agent 247, how do recommendations factor in free access?",GENERAL,1
+"Skip fried stuff—find a smoky, non-veg café meal with approx 30g protein under ₹140.",FOOD_QUERY,0
+Give me a homemade recipe to cook garlic bread.,OUT_OF_SCOPE,2
+"I want a vegan QSR lunch: min 45g protein, max 60g carbs, under 250 kcal.",FOOD_QUERY,0
+What's the current AQI level in Delhi?,OUT_OF_SCOPE,2
+Convert 245 GBP to INR.,OUT_OF_SCOPE,2
+I'm aiming for 28g+ protein and below 60g carbs from a café. Any picks under ₹180?,FOOD_QUERY,0
+Convert 91 kg to lbs.,OUT_OF_SCOPE,2
+How does approximate target matching work in Agent 247?,GENERAL,1
+Any wrap chain around the IT park offering a meal below 650 kcal and under ₹180?,FOOD_QUERY,0
+Suggest a mild option at a wrap chain Banjara Hills with at least 42g protein.,FOOD_QUERY,0
+Compare buying a budget air purifier vs a flagship model for work.,OUT_OF_SCOPE,2
+How does macro estimation accuracy work in Agent 247?,GENERAL,1
+Can you explain your approach to feedback submission?,GENERAL,1
+Looking for approximately 50g carbs and at least 10g fibre from a salad bar under ₹100.,FOOD_QUERY,0
+Any QSR Connaught Place offering a meal below 650 kcal and under ₹140?,FOOD_QUERY,0
+Do you support calorie-based filtering?,GENERAL,1
+"Hey buddy, quick question about privacy. Do you store my location permanently or just for the search?",GENERAL,1
+Looking for something quick at a quick-service chain Andheri West—aiming for roughly 25g carbs and 45g protein.,FOOD_QUERY,0
+Looking for something quick at a quick-service chain Bandra—aiming for roughly 60g carbs and 35g protein.,FOOD_QUERY,0
+How do I create a virtual environment in Python 3?,OUT_OF_SCOPE,2
+I eat strictly vegetarian on Tuesdays and want to avoid refined flour. Suggest a QSR lunch near Wakad with at least 10g fibre and under ₹220.,FOOD_QUERY,0
+"Good afternoon, what's the best way to start chatting with you?",GENERAL,1
+"Hey, quick one! Show me a non-veg protein bagel under 600 kcal and ₹350.",FOOD_QUERY,0
+Who painted Starry Night?,OUT_OF_SCOPE,2
+"Hi Agent 247, thanks for keeping things simple.",GENERAL,1
+How does CRISPR-Cas9 edit genes?,OUT_OF_SCOPE,2
+"Build me a monthly muscle-gain nutrition plan with breakfast, lunch, and dinner.",OUT_OF_SCOPE,2
+calculate emi for 8 lakh loan at 9.5% for 5 yrs,OUT_OF_SCOPE,2
+"Skip fried stuff—find a fresh, vegan QSF outlet meal with approx 28g protein under ₹150.",FOOD_QUERY,0
+Calculate 15 * 28 - 149.,OUT_OF_SCOPE,2
+What's the latest update on AI regulation and the weather in Hyderabad?,OUT_OF_SCOPE,2
+"Good evening, hope you're doing well!",GENERAL,1
+How do I handle null values in Bash?,OUT_OF_SCOPE,2
+"Skip fried stuff—find a spicy, jain food-court counter meal with approx 32g protein under ₹250.",FOOD_QUERY,0
+"Hey there, I noticed you don't handle restaurant management. What types of food outlets do you cover?",GENERAL,1
+"Hey Agent 247, how do recommendations factor in saved preferences?",GENERAL,1
+"Want two egg-based items to combine from a QSF outlet menu: target 22g protein, 15g fibre, under 300 kcal.",FOOD_QUERY,0
+Convert 148 USD to INR.,OUT_OF_SCOPE,2
+Does Agent 247 handle recommendation ranking automatically?,GENERAL,1
+"Compare veg burrito bowl and rajma rice bowl on total carbs, fibre, and price.",FOOD_QUERY,0
+I need a quick-service lunch under ₹250 with minimum 30g protein and 10g fibre.,FOOD_QUERY,0
+Calculate 16 * 24 - 93.,OUT_OF_SCOPE,2
+"Sorry if this is basic, how does account requirements affect my results?",GENERAL,1
+"Good afternoon, do you have any quick tips for first-time users?",GENERAL,1
+Plan a 5-day vacation itinerary for Finland.,OUT_OF_SCOPE,2
+Compare a café cold brew + protein bar combo against a turkey sandwich on calories and budget.,FOOD_QUERY,0
+Do you weigh customer ratings more than price?,GENERAL,1
+Check ratings for vegetarian options at coffee shop chains Saket priced below ₹120.,FOOD_QUERY,0
+What is the boiling point of water on Mount Everest?,OUT_OF_SCOPE,2
+"Hey there, thanks for keeping things simple.",GENERAL,1
+"Hello, I'll be back soon once I know my budget.",GENERAL,1
+"Compare the grilled chicken wrap and paneer tikka wrap on protein, calories, and price.",FOOD_QUERY,0
+"Compare quinoa power bowl vs oat and peanut butter cup on protein, calories, and customer ratings.",FOOD_QUERY,0
+Do you plan to expand diet-planning boundaries in future versions?,GENERAL,1
+Is item comparison logic included for everyone without paying?,GENERAL,1
+"Can you filter QSF options by protein, carbs, and fibre?",GENERAL,1
+I need study notes on thermodynamics and a quick summary of trigonometric identities.,OUT_OF_SCOPE,2
+Write a quick JavaScript snippet to write a unit test.,OUT_OF_SCOPE,2
+"Between the egg bhurji roll and paneer roll at quick-service spots nearby, which is better reviewed?",FOOD_QUERY,0
+Translate 'where is the nearest café' into French and Japanese.,OUT_OF_SCOPE,2
+Need a salad bar breakfast Whitefield under ₹180 with at least 6g fibre and max 700 kcal.,FOOD_QUERY,0
+Draft a quick social media post about global markets and Portugal.,OUT_OF_SCOPE,2
+"Hello Agent 247, quick question—are your prices current? Also find me a café snack under ₹150.",FOOD_QUERY,0
+"Just checking, are there any limits regarding vegan and Jain tags?",GENERAL,1
+Need a hearty grab-and-go bite under ₹140 with roughly 400 kcal.,FOOD_QUERY,0
+Write a full pregnancy nutrition guide by trimester.,OUT_OF_SCOPE,2
+Good evening,GENERAL,1
+Do you plan to expand item comparison logic in future versions?,GENERAL,1
+Convert 67 cm to inches.,OUT_OF_SCOPE,2
+"Yo, nice to meet you! Give me a quick rundown of what makes you useful compared to scrolling menus manually.",GENERAL,1
+Build me a 30-day weight-loss diet chart with daily macros.,OUT_OF_SCOPE,2
+Looking for something quick at a café Cyber Hub—aiming for roughly 50g carbs and 22g protein.,FOOD_QUERY,0
+Give me a practice problem on linear regression with the solution.,OUT_OF_SCOPE,2
+"Yo, glad I found this tool—just checking it out for now.",GENERAL,1
+thnx,GENERAL,1
+"Hey, quick one! Show me a egg-based veg burrito bowl under 650 kcal and ₹300.",FOOD_QUERY,0
+How does Agent 247 work?,GENERAL,1
+"Heya, are you ready to help later?",GENERAL,1
+"Hello, I wanted to understand recommendation ranking before using the assistant.",GENERAL,1
+What's the latest update on AI regulation and the weather in Bengaluru?,OUT_OF_SCOPE,2
+How does category browsing work in Agent 247?,GENERAL,1
+Is abbreviation handling included for everyone without paying?,GENERAL,1
+Any major stock market updates from the Sensex today?,OUT_OF_SCOPE,2
+"Compare soya chunk pulao box vs roasted paneer salad on protein, calories, and customer ratings.",FOOD_QUERY,0
+"I want a vegetarian quick-service restaurant lunch: min 35g protein, max 45g carbs, under 350 kcal.",FOOD_QUERY,0
+"Suggest a fast-casual meal below 50g carbs, 35g+ protein, and under ₹300.",FOOD_QUERY,0
+Give me a practice problem on Euclidean distance with the solution.,OUT_OF_SCOPE,2
+Looking for something quick at a QSF outlet Wakad—aiming for roughly 35g carbs and 50g protein.,FOOD_QUERY,0
+I need study notes on thermodynamics and a quick summary of matrix inversion.,OUT_OF_SCOPE,2
+gluten free cafe lunch options around aundh?,FOOD_QUERY,0
+Which coffee shop near my office gives the most protein per rupee if my budget is ₹220?,FOOD_QUERY,0
+Any big news headlines about RBI rates this week?,OUT_OF_SCOPE,2
+I'm back!,GENERAL,1
+"Budget max ₹280, calories under 700 kcal. Find me a well-reviewed tangy QSF outlet pick Hinjewadi.",FOOD_QUERY,0
+"Calculate my BMR and TDEE based on 75 kg, 178 cm, age 26.",OUT_OF_SCOPE,2
+Can you explain your approach to allergen filtering?,GENERAL,1
+"Hi! If I find an incorrect price on a QSF menu, how can I flag it to your team?",GENERAL,1
+Draft a quick social media post about EV policies and Poland.,OUT_OF_SCOPE,2
+Do reviews praise the portion size of edamame noodle box options Connaught Place under ₹220?,FOOD_QUERY,0
+How do I sort an array of objects in Kotlin?,OUT_OF_SCOPE,2
+"Just checking, are there any limits regarding item comparison logic?",GENERAL,1
+Want a sweet afternoon pick-me-up from a café chain without overdoing it.,FOOD_QUERY,0
+"I want a non-veg QSF outlet lunch: min 20g protein, max 55g carbs, under 700 kcal.",FOOD_QUERY,0
+What do customer reviews say about the greek yogurt parfait at coffee shop spots Saket?,FOOD_QUERY,0
+How do I register my restaurant for FSSAI licensing?,OUT_OF_SCOPE,2
+"Yo, just stopping by to say hello.",GENERAL,1
+I need study notes on osmosis and a quick summary of binomial probability.,OUT_OF_SCOPE,2
+Need a quick vegetarian roll from a food chain near Pimple Saudagar under ₹180.,FOOD_QUERY,0
+Where in the app can I adjust or check details for 24/7 availability?,GENERAL,1
+Compare a regular masala dosa combo vs a millet dosa bowl on fibre and calories.,FOOD_QUERY,0
+Find a vegan falafel pita pocket from a fast-casual spot Andheri West under ₹280.,FOOD_QUERY,0
+Do you plan to expand saved preferences in future versions?,GENERAL,1
+"Yo, do you have any quick tips for first-time users?",GENERAL,1
+What features should I compare when buying a power bank?,OUT_OF_SCOPE,2
+What happens if there's an issue with mobile browser support?,GENERAL,1
+Draft a quick social media post about EV policies and Finland.,OUT_OF_SCOPE,2
+"Between a fish fillet wrap and a edamame noodle box, which is better value for under ₹200?",FOOD_QUERY,0
+Check ratings for dairy-free options at quick-service restaurant chains Andheri West priced below ₹180.,FOOD_QUERY,0
+"Budget max ₹100, calories under 400 kcal. Find me a well-reviewed mild quick-service chain pick Bandra.",FOOD_QUERY,0
+I need study notes on RNA splicing and a quick summary of standard deviation.,OUT_OF_SCOPE,2
+Any QSR snacks under 250 kcal with at least 12g protein?,FOOD_QUERY,0
+"Namaste, glad I found this tool—just checking it out for now.",GENERAL,1
+Is there a heatwave alert in Maharashtra this week?,OUT_OF_SCOPE,2
+What's the latest update on monsoon progress and the weather in Goa?,OUT_OF_SCOPE,2
+Who won the 2022 FIFA World Cup?,OUT_OF_SCOPE,2
+40g protien qsr bowl undr ₹250 near baner,FOOD_QUERY,0
+Which portable SSD is the best buy under ₹1500?,OUT_OF_SCOPE,2
+I need study notes on optical fibers and a quick summary of prime factorization.,OUT_OF_SCOPE,2
+Show me how to resolve a Git rebase conflict.,OUT_OF_SCOPE,2
+What's the forecast and chance of rain in Bengaluru tomorrow?,OUT_OF_SCOPE,2
+Need a QSF outlet breakfast Pimpri under ₹200 with at least 15g fibre and max 600 kcal.,FOOD_QUERY,0
+"Comparing two quick-service spots near my office in Aundh. Which one gives more protein per ₹100, and how do customer reviews rate their hygiene?",FOOD_QUERY,0
+What two vegetarian items from nearby QSF chains give me 40g protein without crossing ₹280?,FOOD_QUERY,0
+"Hi Agent 247, just testing if you respond fast.",GENERAL,1
+How do I read a CSV file in JavaScript?,OUT_OF_SCOPE,2
+What's the latest update on AI regulation and the weather in Kolkata?,OUT_OF_SCOPE,2
+Who developed Agent 247?,GENERAL,1
+Can you remember my dietary preferences across chats?,GENERAL,1
+What's the weather forecast for Pune tomorrow?,OUT_OF_SCOPE,2
+"Good morning, glad I found this tool—just checking it out for now.",GENERAL,1
+Check ratings for veg options at food-court counter chains within 2 km priced below ₹220.,FOOD_QUERY,0
+Calculate 84 * 53 - 56.,OUT_OF_SCOPE,2
+How does QSF outlet coverage work in Agent 247?,GENERAL,1
+Wait—can you double-check how Agent 247 handles budget filtering in rupees?,GENERAL,1
+Does Agent 247 handle subscription pricing automatically?,GENERAL,1
+"Hey Agent 247, how do recommendations factor in reporting outdated prices?",GENERAL,1
+I'm new here—how reliable is Agent 247 with combo-building logic?,GENERAL,1
+Hi! Is category browsing something you currently support?,GENERAL,1
+"Heya, what's the best way to start chatting with you?",GENERAL,1
+How does reporting outdated prices work in Agent 247?,GENERAL,1
+How does Doppler shift work in everyday life?,OUT_OF_SCOPE,2
+Can I compare prices per gram of protein?,GENERAL,1
+Do reviews praise the portion size of cottage cheese toastie options Kothrud under ₹250?,FOOD_QUERY,0
+Does Agent 247 handle mobile browser support automatically?,GENERAL,1
+"Hey Agent 247, how do recommendations factor in item comparison logic?",GENERAL,1
+Which smartwatch is the best buy under ₹12000?,OUT_OF_SCOPE,2
+non veg protien rich wrap under 200 near pimpri,FOOD_QUERY,0
+"Budget max ₹300, calories under 500 kcal. Find me a well-reviewed creamy coffee shop pick Cyber Hub.",FOOD_QUERY,0
+Looking for the best bang for my buck at any quick-service counter around Pimpri.,FOOD_QUERY,0
+"Hi, you seem pretty straightforward to use!",GENERAL,1
+Draft a quick social media post about cricket world cup and Greece.,OUT_OF_SCOPE,2
+Write a quick Python snippet to set up logging.,OUT_OF_SCOPE,2
+Convert 142 USD to INR.,OUT_OF_SCOPE,2
+How does account requirements work in Agent 247?,GENERAL,1
+What do customer reviews say about the fish fillet wrap at QSR spots near my office?,FOOD_QUERY,0
+Suggest a light option at a salad bar MG Road with at least 22g protein.,FOOD_QUERY,0
+How does plate tectonics work in everyday life?,OUT_OF_SCOPE,2
+Check ratings for veg options at fast-casual spot chains Koramangala priced below ₹150.,FOOD_QUERY,0
+Do reviews praise the portion size of edamame noodle box options MG Road under ₹180?,FOOD_QUERY,0
+Plan a 4-day vacation itinerary for South Korea.,OUT_OF_SCOPE,2
+Explain Euclidean distance in simple terms.,OUT_OF_SCOPE,2
+"I want a non-veg coffee shop lunch: min 28g protein, max 35g carbs, under 700 kcal.",FOOD_QUERY,0
+Hello again! Just checking—are your recommendations ever paid ads from food chains?,GENERAL,1
+"Hey Agent 247, how do recommendations factor in subscription pricing?",GENERAL,1
+How do you rank one QSF option above another?,GENERAL,1
+Do reviews praise the portion size of avocado sourdough toast options Connaught Place under ₹220?,FOOD_QUERY,0
+"Hey, quick one! Show me a egg-based millet dosa combo under 650 kcal and ₹150.",FOOD_QUERY,0
+Do reviews praise the portion size of millet dosa combo options Koregaon Park under ₹280?,FOOD_QUERY,0
+Find me a crispy falafel wrap at a nearby QSR priced below ₹200.,FOOD_QUERY,0
+Draft a quick social media post about smartphone releases and Greece.,OUT_OF_SCOPE,2
+Convert 62 GBP to INR.,OUT_OF_SCOPE,2
+What is the atomic number of carbon?,OUT_OF_SCOPE,2
+"Compare whole-wheat veggie sub vs tofu teriyaki bowl on protein, calories, and customer ratings.",FOOD_QUERY,0
+Do reviews praise the portion size of soya chunk pulao box options Koregaon Park under ₹120?,FOOD_QUERY,0
+Could you clarify your policy or capability on location privacy?,GENERAL,1
+What movies feature the most famous restaurant kitchen scenes?,OUT_OF_SCOPE,2
+What's the forecast and chance of rain in Jaipur tomorrow?,OUT_OF_SCOPE,2
+I need study notes on Doppler shift and a quick summary of Bayes' theorem.,OUT_OF_SCOPE,2
+"Hi Agent 247, where's a clean quick-service chain Whitefield serving a greek yogurt parfait below ₹150?",FOOD_QUERY,0
+Good evening! Can you filter out dairy? I need a light dinner under 400 kcal near Aundh.,FOOD_QUERY,0
+Find a keto-friendly smoked chicken salad from a wrap chain Pimpri under ₹200.,FOOD_QUERY,0
+How does free access work in Agent 247?,GENERAL,1
+"Namaste, nice to see an assistant available all day.",GENERAL,1
+"I want a egg-based quick-service restaurant lunch: min 25g protein, max 20g carbs, under 700 kcal.",FOOD_QUERY,0
+Could you clarify your policy or capability on response speed?,GENERAL,1
+Recommend three great strategy games to check out.,OUT_OF_SCOPE,2
+"Hello, I wanted to understand item comparison logic before using the assistant.",GENERAL,1
+Need a food-court counter breakfast Kothrud under ₹250 with at least 16g fibre and max 700 kcal.,FOOD_QUERY,0
+Solve 4x - 9 = 19 for x.,OUT_OF_SCOPE,2
+Where in the app can I adjust or check details for abbreviation handling?,GENERAL,1
+Find a egg-based soya chunk pulao box from a coffee shop Wakad under ₹250.,FOOD_QUERY,0
+What happens if there's an issue with supported cities?,GENERAL,1
+Convert 160 USD to INR.,OUT_OF_SCOPE,2
+Where in the app can I adjust or check details for diet-planning boundaries?,GENERAL,1
+"Good evening, thanks for keeping things simple.",GENERAL,1
+Suggest a high-fibre lunch bowl from a chain with 12g to 15g fibre under ₹240.,FOOD_QUERY,0
+Can you explain your approach to supported cities?,GENERAL,1
+What happened in yesterday's parliamentary session?,OUT_OF_SCOPE,2
+Which electric toothbrush is the best buy under ₹4000?,OUT_OF_SCOPE,2
+Looking for a quick Mexican burrito bowl from a fast-casual chain in HSR Layout.,FOOD_QUERY,0
+how to exit vim,OUT_OF_SCOPE,2
+"Hi Agent 247, where's a clean fast-casual spot Koregaon Park serving a greek yogurt parfait below ₹220?",FOOD_QUERY,0
+How do I implement binary search in Python?,OUT_OF_SCOPE,2
+Where is my Swiggy delivery driver right now?,OUT_OF_SCOPE,2
+Which portable SSD is the best buy under ₹4000?,OUT_OF_SCOPE,2
+"Sorry if this is basic, how does chat history deletion affect my results?",GENERAL,1
+Can you explain your approach to location privacy?,GENERAL,1
+Do you summarize customer reviews and ratings?,GENERAL,1
+Suggest a durable cabin trolley bag for air travel.,OUT_OF_SCOPE,2
+Calculate 79 * 59 - 256.,OUT_OF_SCOPE,2
+Need a fresh grab-and-go bite under ₹120 with roughly 350 kcal.,FOOD_QUERY,0
+"Thanks earlier! Also, how do you deal with ordering limitations?",GENERAL,1
+Pair two food-court counter items Pimpri so I reach 10g fibre and 32g protein below ₹350.,FOOD_QUERY,0
+"Hi Agent 247, nice to see an assistant available all day.",GENERAL,1
+avg reviews of quinoa bowl at hinjewadi qsr?,FOOD_QUERY,0
+"Good morning, hope you're doing well!",GENERAL,1
+"Compare lentil soup bowl vs chicken tikka rice bowl on protein, calories, and customer ratings.",FOOD_QUERY,0
+Namaste,GENERAL,1
+What features should I compare when buying a monitor stand?,OUT_OF_SCOPE,2
+Explain the main causes of the Industrial Revolution.,OUT_OF_SCOPE,2
+"Thanks for the clarification! Also, how do you actually rank recommendations—by rating, price, or nutrition?",GENERAL,1
+"Do you support minimum, maximum, and approximate nutritional targets?",GENERAL,1
+Looking for something quick at a café near the metro—aiming for roughly 40g carbs and 20g protein.,FOOD_QUERY,0
+Plan a 3-day vacation itinerary for Morocco.,OUT_OF_SCOPE,2
+Convert 22 cm to inches.,OUT_OF_SCOPE,2
+Do reviews praise the portion size of whole-wheat veggie sub options within 2 km under ₹300?,FOOD_QUERY,0
+Need a QSF outlet breakfast Banjara Hills under ₹200 with at least 12g fibre and max 600 kcal.,FOOD_QUERY,0
+Write a bash script to zip log files older than 7 days.,OUT_OF_SCOPE,2
+Find a chicken wrap from a food chain containing roughly 30g protein and under 450 kcal.,FOOD_QUERY,0
+I need study notes on electromagnetism and a quick summary of trigonometric identities.,OUT_OF_SCOPE,2
+Give me a practice problem on logarithms with the solution.,OUT_OF_SCOPE,2
+Hello again!,GENERAL,1
+Find a dairy-free cold brew protein shake from a QSR Bandra under ₹120.,FOOD_QUERY,0
+Give me a practice problem on prime factorization with the solution.,OUT_OF_SCOPE,2
+Want a vegan QSF wrap containing at least 22g protein and less than 480 kcal.,FOOD_QUERY,0
+"Hi Agent 247, how's everything running today?",GENERAL,1
+need high fiber cafe bfast undr 150 rs,FOOD_QUERY,0
+"Hello, I wanted to understand restaurant-management boundaries before using the assistant.",GENERAL,1
+Where in the app can I adjust or check details for review summarization?,GENERAL,1
+Calculate 58 * 34 - 109.,OUT_OF_SCOPE,2
+Hi! Is ordering limitations something you currently support?,GENERAL,1
+Where in the app can I adjust or check details for multi-sentence queries?,GENERAL,1
+Explain chain rule in simple terms.,OUT_OF_SCOPE,2
+What do customer reviews say about the grilled chicken wrap at coffee shop spots Andheri West?,FOOD_QUERY,0
+Find a light QSR salad under 320 kcal with approximately 20g protein.,FOOD_QUERY,0
+Calculate 47 * 45 - 136.,OUT_OF_SCOPE,2
+How do I set up logging in TypeScript?,OUT_OF_SCOPE,2
+Build me a 7-day marathon diet chart with daily macros.,OUT_OF_SCOPE,2
+How do I remove duplicates in Bash?,OUT_OF_SCOPE,2
+"Hey buddy, I know you focus on QSF spots—show me the best rated ones around Hinjewadi.",FOOD_QUERY,0
+"Budget max ₹150, calories under 550 kcal. Find me a well-reviewed mild quick-service restaurant pick HSR Layout.",FOOD_QUERY,0
+How can a restaurant owner improve table turnover?,OUT_OF_SCOPE,2
+Need a quick shawarma or pita pocket from a QSR near Pimpri under ₹190.,FOOD_QUERY,0
+Does Agent 247 handle chat history deletion automatically?,GENERAL,1
+Hi! Is budget filtering in rupees something you currently support?,GENERAL,1
+Which air purifier is the best buy under ₹7000?,OUT_OF_SCOPE,2
+Need a light grab-and-go bite under ₹250 with roughly 600 kcal.,FOOD_QUERY,0
+Any big news headlines about EV policies this week?,OUT_OF_SCOPE,2
+Need a coffee shop breakfast near the metro under ₹400 with at least 12g fibre and max 400 kcal.,FOOD_QUERY,0
+Hi,GENERAL,1
+How can a restaurant owner improve kitchen staff shifts?,OUT_OF_SCOPE,2
+Combine a hummus and veggies box with a side from a café to hit 42g protein under ₹120.,FOOD_QUERY,0
+I need study notes on aerodynamic lift and a quick summary of eigenvalues.,OUT_OF_SCOPE,2
+Write a quick JavaScript snippet to set up logging.,OUT_OF_SCOPE,2
+Looking for approximately 30g carbs and at least 14g fibre from a quick-service restaurant under ₹320.,FOOD_QUERY,0
+Can you explain why you recommended a specific option?,GENERAL,1
+"Between a moong dal chilla roll and a sprouts and corn chaat, which is better value for under ₹100?",FOOD_QUERY,0
+"Yo, just testing if you respond fast.",GENERAL,1
+Looking for a vegetarian QSF option with 25g protein and under ₹200.,FOOD_QUERY,0
+I need study notes on superconductivity and a quick summary of Euclidean distance.,OUT_OF_SCOPE,2
+See you later.,GENERAL,1
+"Sorry if this is basic, how does multi-sentence queries affect my results?",GENERAL,1
+Need a QSR breakfast Pimpri under ₹180 with at least 15g fibre and max 400 kcal.,FOOD_QUERY,0
+Suggest a mild option at a coffee shop around the IT park with at least 55g protein.,FOOD_QUERY,0
+"Good morning, do you have any quick tips for first-time users?",GENERAL,1
+How does the DRS review system work in cricket?,OUT_OF_SCOPE,2
+"Namaste, how's everything running today?",GENERAL,1
+"Good evening, can you give me a one-line intro?",GENERAL,1
+"Hello, I wanted to understand allergen filtering before using the assistant.",GENERAL,1
+Do you plan to expand QSF outlet coverage in future versions?,GENERAL,1
+Does a user need to configure anything for diet-planning boundaries?,GENERAL,1
+"Good morning, just testing if you respond fast.",GENERAL,1
+Check ratings for egg-based options at quick-service restaurant chains Chinchwad priced below ₹140.,FOOD_QUERY,0
+How does multi-sentence queries work in Agent 247?,GENERAL,1
+I'm aiming for 20g+ protein and below 60g carbs from a food-court counter. Any picks under ₹280?,FOOD_QUERY,0
+Give me QSR options with 50g protein and total calories under 650 kcal.,FOOD_QUERY,0
+"Good morning! Do you compare customer reviews? Either way, compare two breakfast wraps near Baner.",FOOD_QUERY,0
+Need a QSR breakfast within 2 km under ₹320 with at least 18g fibre and max 600 kcal.,FOOD_QUERY,0
+"Thanks earlier! Also, how do you deal with abbreviation handling?",GENERAL,1
+Could you clarify your policy or capability on review summarization?,GENERAL,1
+Namaste! Never used this before—suggest a pure veg thali or bowl from a QSR under ₹200.,FOOD_QUERY,0
+Recommend three great crime podcasts to check out.,OUT_OF_SCOPE,2
+Write a quick TypeScript snippet to measure runtime.,OUT_OF_SCOPE,2
+What do customer reviews say about the protein bagel at QSR spots Banjara Hills?,FOOD_QUERY,0
+Which café Banjara Hills gives the most protein per rupee if my budget is ₹150?,FOOD_QUERY,0
+"Hello, I wanted to understand ordering limitations before using the assistant.",GENERAL,1
+Build me a 7-day cutting diet chart with daily macros.,OUT_OF_SCOPE,2
+How can a restaurant owner improve POS billing?,OUT_OF_SCOPE,2
+Write a quick TypeScript snippet to write a unit test.,OUT_OF_SCOPE,2
+Plan a 3-day vacation itinerary for Poland.,OUT_OF_SCOPE,2
+"Thanks earlier! Also, how do you deal with free access?",GENERAL,1
+Hi Agent 247,GENERAL,1
+Plan a 4-day vacation itinerary for Finland.,OUT_OF_SCOPE,2
+"Sorry if this is basic, how does QSF outlet coverage affect my results?",GENERAL,1
+Looking for something quick at a fast-casual spot Chinchwad—aiming for roughly 25g carbs and 55g protein.,FOOD_QUERY,0
+Explain matrix inversion in simple terms.,OUT_OF_SCOPE,2
+Calculate 24 * 45 - 139.,OUT_OF_SCOPE,2
+I'm aiming for 18g+ protein and below 30g carbs from a fast-casual spot. Any picks under ₹180?,FOOD_QUERY,0
+"Hello, I wanted to understand abbreviation handling before using the assistant.",GENERAL,1
+Which travel backpack is the best buy under ₹2500?,OUT_OF_SCOPE,2
+Plan a 5-day vacation itinerary for Vietnam.,OUT_OF_SCOPE,2
+Pair two fast-casual spot items Banjara Hills so I reach 16g fibre and 18g protein below ₹280.,FOOD_QUERY,0
+Quick question about the app: what should I know about approximate target matching?,GENERAL,1
+What's the latest update on EV policies and the weather in Pune?,OUT_OF_SCOPE,2
+Pair two salad bar items Connaught Place so I reach 16g fibre and 38g protein below ₹140.,FOOD_QUERY,0
+Give me a practice problem on chain rule with the solution.,OUT_OF_SCOPE,2
+Need a QSF outlet breakfast around the IT park under ₹220 with at least 10g fibre and max 250 kcal.,FOOD_QUERY,0
+"Between a multigrain club sandwich and a tofu teriyaki bowl, which is better value for under ₹350?",FOOD_QUERY,0
+Do reviews praise the portion size of tofu teriyaki bowl options Viman Nagar under ₹280?,FOOD_QUERY,0
+Looking for something quick at a quick-service chain Pimpri—aiming for roughly 50g carbs and 38g protein.,FOOD_QUERY,0
+Do reviews praise the portion size of chicken tikka rice bowl options near my office under ₹300?,FOOD_QUERY,0
+Which 1.5-ton inverter AC is most energy efficient?,OUT_OF_SCOPE,2
+Calculate 63 * 37 - 134.,OUT_OF_SCOPE,2
+"Craving bold flavors tonight, budget around ₹300, near Aundh.",FOOD_QUERY,0
+Any QSF outlet Koregaon Park offering a meal below 700 kcal and under ₹300?,FOOD_QUERY,0
+I want something crunchy from a cafe chain near Andheri West under ₹160.,FOOD_QUERY,0
+Draft a quick social media post about smartphone releases and Morocco.,OUT_OF_SCOPE,2
+"Hey, quick one! Show me a low-carb fish fillet wrap under 600 kcal and ₹350.",FOOD_QUERY,0
+Write a quick Python snippet to parse JSON safely.,OUT_OF_SCOPE,2
+Write a quick Java snippet to write a unit test.,OUT_OF_SCOPE,2
+Do reviews praise the portion size of fish fillet wrap options HSR Layout under ₹300?,FOOD_QUERY,0
+Do you plan to expand free access in future versions?,GENERAL,1
+Calculate 90 * 25 - 116.,OUT_OF_SCOPE,2
+What do customer reviews say about the quinoa power bowl at quick-service chain spots Indiranagar?,FOOD_QUERY,0
+"Wait—so you help me discover QSF options, not place orders?",GENERAL,1
+Is category browsing included for everyone without paying?,GENERAL,1
+"I want a jain QSR lunch: min 42g protein, max 50g carbs, under 450 kcal.",FOOD_QUERY,0
+"Heya, just stopping by to say hello.",GENERAL,1
+Convert 128 cm to inches.,OUT_OF_SCOPE,2
+Convert 205 km to miles.,OUT_OF_SCOPE,2
+Design a 7-day keto meal plan with grocery shopping list.,OUT_OF_SCOPE,2
+Can you suggest combinations of multiple items to hit a macro goal?,GENERAL,1
+What happens if there's an issue with diet-planning boundaries?,GENERAL,1
+Hi! Is reporting outdated prices something you currently support?,GENERAL,1
+"Heya, just testing if you respond fast.",GENERAL,1
+Create a complete 4-week weight-loss diet chart for me.,OUT_OF_SCOPE,2
+What do customer reviews say about the whole-wheat veggie sub at fast-casual spot spots near my office?,FOOD_QUERY,0
+"Hey, quick one! Show me a egg-based hummus and veggies box under 250 kcal and ₹320.",FOOD_QUERY,0
+How do I get better recommendations from you?,GENERAL,1
+"Hey Agent 247, how do recommendations factor in recommendation ranking?",GENERAL,1
+Good night!,GENERAL,1
+"Recommend noise-canceling headphones below ₹8,000.",OUT_OF_SCOPE,2
+I need study notes on plate tectonics and a quick summary of binomial probability.,OUT_OF_SCOPE,2
+Write a quick C++ snippet to handle null values.,OUT_OF_SCOPE,2
+Are the customer reviews for the quinoa salad bowl at that Wakad QSR mostly positive?,FOOD_QUERY,0
+What's the latest update on RBI rates and the weather in Mumbai?,OUT_OF_SCOPE,2
+Write a quick Python snippet to measure runtime.,OUT_OF_SCOPE,2
+Do you cover fine-dining restaurants or mostly QSF outlets?,GENERAL,1
+What is your main purpose?,GENERAL,1
+Is multi-sentence queries included for everyone without paying?,GENERAL,1
+"My stomach feels sensitive today, recommend a mild, gentle QSR option nearby.",FOOD_QUERY,0
+Hi! Is saved preferences something you currently support?,GENERAL,1
+"Thanks earlier! Also, how do you deal with allergen filtering?",GENERAL,1
+"Hey there, how's everything running today?",GENERAL,1
+Calculate 28 * 66 - 127.,OUT_OF_SCOPE,2
+Do you plan to expand ordering limitations in future versions?,GENERAL,1
+"Good morning, can you give me a one-line intro?",GENERAL,1
+Write a Python function to reverse a linked list.,OUT_OF_SCOPE,2
+gn!,GENERAL,1
+Bye!,GENERAL,1
+How does osmosis work in everyday life?,OUT_OF_SCOPE,2
+Convert 63 GBP to INR.,OUT_OF_SCOPE,2
+How do I write a unit test in Rust?,OUT_OF_SCOPE,2
+Calculate the profit margin if a café sells a wrap for ₹220 that costs ₹85 to make.,OUT_OF_SCOPE,2
+I need study notes on RNA splicing and a quick summary of chain rule.,OUT_OF_SCOPE,2
+I need study notes on aerodynamic lift and a quick summary of linear regression.,OUT_OF_SCOPE,2
+Which quick-service restaurant Juhu gives the most protein per rupee if my budget is ₹150?,FOOD_QUERY,0
+Compare buying a budget noise-canceling headphones vs a flagship model for work.,OUT_OF_SCOPE,2
+"I want a vegetarian food-court counter lunch: min 20g protein, max 55g carbs, under 650 kcal.",FOOD_QUERY,0
+Trying to cut back on junk but still want fast-casual convenience near Koregaon Park.,FOOD_QUERY,0
+How does chat history deletion work in Agent 247?,GENERAL,1
+"lcm of 14, 21 and 28",OUT_OF_SCOPE,2
+"Okay, got it.",GENERAL,1
+ty,GENERAL,1
+Looking for approximately 20g carbs and at least 14g fibre from a QSR under ₹320.,FOOD_QUERY,0
+Need a smoky grab-and-go bite under ₹100 with roughly 300 kcal.,FOOD_QUERY,0
+Calculate 25 * 77 - 54.,OUT_OF_SCOPE,2
+"Hello, can you give me a one-line intro?",GENERAL,1
+I'm aiming for 50g+ protein and below 35g carbs from a fast-casual spot. Any picks under ₹320?,FOOD_QUERY,0
+Hi! Is recommendation ranking something you currently support?,GENERAL,1
+Can you explain your approach to typo tolerance?,GENERAL,1
+Find a fast-casual Asian bowl spot near Gachibowli priced below ₹300.,FOOD_QUERY,0
+"Hey, quick one! Show me a gluten-free moong dal chilla roll under 550 kcal and ₹250.",FOOD_QUERY,0
+I'm new here—how reliable is Agent 247 with supported cities?,GENERAL,1
+Could you clarify your policy or capability on delivery limitations?,GENERAL,1
+Convert 159 USD to INR.,OUT_OF_SCOPE,2
+What combination of three small QSR snacks hits 50g protein while staying below ₹300?,FOOD_QUERY,0
+"Thanks earlier! Also, how do you deal with combo-building logic?",GENERAL,1
+Which portable SSD is the best buy under ₹12000?,OUT_OF_SCOPE,2
+"Heya, do you have any quick tips for first-time users?",GENERAL,1
+What's the latest update on EV policies and the weather in Mumbai?,OUT_OF_SCOPE,2
+I need study notes on osmosis and a quick summary of standard deviation.,OUT_OF_SCOPE,2
+Hi! Is sponsored listings policy something you currently support?,GENERAL,1
+"Skip fried stuff—find a spicy, vegetarian quick-service chain meal with approx 30g protein under ₹200.",FOOD_QUERY,0
+I need study notes on greenhouse gases and a quick summary of Euclidean distance.,OUT_OF_SCOPE,2
+"Watching my intake this week, point me to a dependable cafe chain near Wakad.",FOOD_QUERY,0
+Any food-court counter within 2 km offering a meal below 650 kcal and under ₹200?,FOOD_QUERY,0
+"Skip fried stuff—find a hearty, keto-friendly quick-service restaurant meal with approx 25g protein under ₹350.",FOOD_QUERY,0
+Is response speed included for everyone without paying?,GENERAL,1
+"Hey, are you ready to help later?",GENERAL,1
+Quick question about the app: what should I know about allergen filtering?,GENERAL,1
+k thx bye,GENERAL,1
+I need study notes on plate tectonics and a quick summary of logarithms.,OUT_OF_SCOPE,2
+What do customer reviews say about the moong dal chilla roll at fast-casual spot spots Cyber Hub?,FOOD_QUERY,0
+Convert 40 kg to lbs.,OUT_OF_SCOPE,2
+Suggest a good sci-fi series on streaming right now.,OUT_OF_SCOPE,2
+Do I need to format my queries in a special way?,GENERAL,1
+Yo!,GENERAL,1
+Who holds the record for most ODI runs in cricket?,OUT_OF_SCOPE,2
+I need study notes on greenhouse gases and a quick summary of chain rule.,OUT_OF_SCOPE,2
+Convert 247 USD to INR.,OUT_OF_SCOPE,2
+"I want a egg-based wrap chain lunch: min 42g protein, max 50g carbs, under 600 kcal.",FOOD_QUERY,0
+Which wrap chain Saket gives the most protein per rupee if my budget is ₹320?,FOOD_QUERY,0
+What's the latest update on monsoon progress and the weather in Hyderabad?,OUT_OF_SCOPE,2
+"Between a cottage cheese toastie and a roasted paneer salad, which is better value for under ₹400?",FOOD_QUERY,0
+Write a quick Java snippet to implement binary search.,OUT_OF_SCOPE,2
+What do customer reviews say about the soya chunk pulao box at quick-service chain spots near my office?,FOOD_QUERY,0
+Wait—can you double-check how Agent 247 handles location privacy?,GENERAL,1
+Explain the long-term metabolic effects of a carnivore diet.,OUT_OF_SCOPE,2
+Convert 293 kg to lbs.,OUT_OF_SCOPE,2
+"Heya, nice to see an assistant available all day.",GENERAL,1
+Write a short poem about drinking coffee on a rainy morning.,OUT_OF_SCOPE,2
+Build me a 7-day bulking diet chart with daily macros.,OUT_OF_SCOPE,2
+Skipped breakfast and I'm starving—need something filling near my office right now.,FOOD_QUERY,0
+"Awesome, appreciate the clear answer. Catch you later around dinner time!",GENERAL,1
+"Best running shoes for wide feet under ₹5,000?",OUT_OF_SCOPE,2
+Do you process orders and payments?,GENERAL,1
+Hi! Is account requirements something you currently support?,GENERAL,1
+Is Agent 247 free to use?,GENERAL,1
+"Namaste, just stopping by to say hello.",GENERAL,1
+Calculate 36 * 56 - 250.,OUT_OF_SCOPE,2
+What do customer reviews say about the roasted paneer salad at quick-service chain spots Banjara Hills?,FOOD_QUERY,0
+Suggest a tangy option at a quick-service chain Hinjewadi with at least 35g protein.,FOOD_QUERY,0
+Which travel backpack is the best buy under ₹12000?,OUT_OF_SCOPE,2
+What's the forecast and chance of rain in Chennai tomorrow?,OUT_OF_SCOPE,2
+What features should I compare when buying a smartwatch?,OUT_OF_SCOPE,2
+Looking for something quick at a quick-service restaurant Indiranagar—aiming for roughly 25g carbs and 45g protein.,FOOD_QUERY,0
+Looking for something quick at a quick-service restaurant Kothrud—aiming for roughly 60g carbs and 50g protein.,FOOD_QUERY,0
+Pair two café items around the IT park so I reach 14g fibre and 42g protein below ₹320.,FOOD_QUERY,0
+"Compute the determinant of a 2x2 matrix [[3, 2], [1, 4]].",OUT_OF_SCOPE,2
+I'm studying for an exam tonight. Explain Bayes' theorem and also summarize the causes of World War I.,OUT_OF_SCOPE,2
+"Hey Agent 247, how do recommendations factor in budget filtering in rupees?",GENERAL,1
+I need study notes on RNA splicing and a quick summary of Euclidean distance.,OUT_OF_SCOPE,2
+Where in the app can I adjust or check details for delivery limitations?,GENERAL,1
+Write a quick TypeScript snippet to remove duplicates.,OUT_OF_SCOPE,2
+Combine a avocado sourdough toast with a side from a wrap chain to hit 18g protein under ₹400.,FOOD_QUERY,0
+Combine a egg bhurji sandwich with a side from a QSR to hit 20g protein under ₹220.,FOOD_QUERY,0
+Need a coffee shop breakfast Wakad under ₹180 with at least 15g fibre and max 550 kcal.,FOOD_QUERY,0
+How do I reverse insulin resistance through a lifestyle diet plan?,OUT_OF_SCOPE,2
+Calculate 57 * 73 - 237.,OUT_OF_SCOPE,2
+"Planning a 5-day trip to Ladakh next month. What permits do I need, and which action camera under ₹25,000 is best?",OUT_OF_SCOPE,2
+"Heya, I'll be back soon once I know my budget.",GENERAL,1
+whr to get the highest rated grilled sandwich undr ₹180,FOOD_QUERY,0
+"Which smartphone has the best battery life under ₹30,000?",OUT_OF_SCOPE,2
+Which quick-service chain Viman Nagar gives the most protein per rupee if my budget is ₹280?,FOOD_QUERY,0
+"Cool, makes sense.",GENERAL,1
+Write a quick C++ snippet to read a CSV file.,OUT_OF_SCOPE,2
+"Compare mushroom melt panini vs falafel pita pocket on protein, calories, and customer ratings.",FOOD_QUERY,0
+Combine a café drink and a sandwich to get at least 30g protein and 10g fibre under ₹280.,FOOD_QUERY,0
+How do I remove duplicates in Python?,OUT_OF_SCOPE,2
+"Budget max ₹220, calories under 400 kcal. Find me a well-reviewed hearty QSF outlet pick Gachibowli.",FOOD_QUERY,0
+What features should I compare when buying a electric toothbrush?,OUT_OF_SCOPE,2
+Can you explain your approach to account requirements?,GENERAL,1
+smthn light <350 kcal from a cafe rn,FOOD_QUERY,0
+Draft a quick social media post about monsoon progress and Finland.,OUT_OF_SCOPE,2
+Plan a 3-day vacation itinerary for Portugal.,OUT_OF_SCOPE,2
+What are the top-rated breakfast combos at quick-service spots near MG Road?,FOOD_QUERY,0
+What happens if there's an issue with restaurant-management boundaries?,GENERAL,1
+Build me a 14-day marathon diet chart with daily macros.,OUT_OF_SCOPE,2
+Can you explain your approach to macro estimation accuracy?,GENERAL,1
+I'm new here—how reliable is Agent 247 with restaurant-management boundaries?,GENERAL,1
+"Thanks earlier! Also, how do you deal with café menu updates?",GENERAL,1
+Looking for something quick at a quick-service restaurant near my office—aiming for roughly 20g carbs and 40g protein.,FOOD_QUERY,0
+Cheers!,GENERAL,1
+Check ratings for gluten-free options at QSR chains Koramangala priced below ₹350.,FOOD_QUERY,0
+Convert 161 km to miles.,OUT_OF_SCOPE,2
+People seem divided on the keto bowl in Pimple Saudagar—what are the common pros and cons in reviews?,FOOD_QUERY,0
+Does a user need to configure anything for allergen filtering?,GENERAL,1
+"Skip fried stuff—find a creamy, jain quick-service chain meal with approx 45g protein under ₹150.",FOOD_QUERY,0
+"Hi, thanks for being 24/7! Find me a spicy chicken wrap with at least 30g protein nearby.",FOOD_QUERY,0
+Which salad bar Chinchwad gives the most protein per rupee if my budget is ₹320?,FOOD_QUERY,0
+Where in the app can I adjust or check details for manual area input?,GENERAL,1
+"Hi, what's the best way to start chatting with you?",GENERAL,1
+Can restaurant owners manage inventory through you?,GENERAL,1
+Where in the app can I adjust or check details for supported cities?,GENERAL,1
+"Between a smoked chicken salad and a paneer tikka flatbread, which is better value for under ₹100?",FOOD_QUERY,0
+"Want two egg-based items to combine from a fast-casual spot menu: target 30g protein, 16g fibre, under 600 kcal.",FOOD_QUERY,0
+Explain logarithms in simple terms.,OUT_OF_SCOPE,2
+"Namaste, thanks for keeping things simple.",GENERAL,1
+I'm aiming for 18g+ protein and below 50g carbs from a wrap chain. Any picks under ₹150?,FOOD_QUERY,0
+What happens if there's an issue with rating weights?,GENERAL,1
+I need study notes on radioactive decay and a quick summary of logarithms.,OUT_OF_SCOPE,2
+Any big news headlines about monsoon progress this week?,OUT_OF_SCOPE,2
+Quick question about the app: what should I know about sponsored listings policy?,GENERAL,1
+What's the latest update on AI regulation and the weather in Nagpur?,OUT_OF_SCOPE,2
+How fast does Agent 247 respond to requests?,GENERAL,1
+Convert 76 USD to INR.,OUT_OF_SCOPE,2
+How do I implement binary search in SQL?,OUT_OF_SCOPE,2
+Suggest a non-veg main and a veg side from QSR menus totaling at least 55g protein under ₹350.,FOOD_QUERY,0
+Give me a step-by-step recipe to bake sourdough bread at home.,OUT_OF_SCOPE,2
+Suggest a mild option at a coffee shop Bandra with at least 55g protein.,FOOD_QUERY,0
+How do I parse JSON safely in Java?,OUT_OF_SCOPE,2
+Quick question about the app: what should I know about recommendation ranking?,GENERAL,1
+Quick question about the app: what should I know about saved preferences?,GENERAL,1
+Name the best co-op games to play on PS5.,OUT_OF_SCOPE,2
+What is the offside rule in football?,OUT_OF_SCOPE,2
+Hi! Is feedback submission something you currently support?,GENERAL,1
+Pair two food-court counter items Powai so I reach 18g fibre and 50g protein below ₹350.,FOOD_QUERY,0
+Looking for approximately 35g carbs and at least 12g fibre from a salad bar under ₹250.,FOOD_QUERY,0
+Wait—can you double-check how Agent 247 handles restaurant-management boundaries?,GENERAL,1
+Is 24/7 availability included for everyone without paying?,GENERAL,1
+"Hello, how's everything running today?",GENERAL,1
+Need a tangy grab-and-go bite under ₹350 with roughly 350 kcal.,FOOD_QUERY,0
+"Compare avocado sourdough toast vs millet dosa combo on protein, calories, and customer ratings.",FOOD_QUERY,0
+I'm aiming for 35g+ protein and below 55g carbs from a quick-service chain. Any picks under ₹350?,FOOD_QUERY,0
+What can you help me with?,GENERAL,1
+"Thanks earlier! Also, how do you deal with mobile browser support?",GENERAL,1
+What happens if there's an issue with delivery limitations?,GENERAL,1
+Explain Newton's second law of motion.,OUT_OF_SCOPE,2
+Recommend three great comedy specials to check out.,OUT_OF_SCOPE,2
+Need a creamy grab-and-go bite under ₹400 with roughly 450 kcal.,FOOD_QUERY,0
+Which power bank is the best buy under ₹12000?,OUT_OF_SCOPE,2
+"Hi Agent 247, where's a clean café Viman Nagar serving a oat and peanut butter cup below ₹250?",FOOD_QUERY,0
+Which smartwatch is the best buy under ₹4000?,OUT_OF_SCOPE,2
+Find a gluten-free grilled chicken wrap from a food-court counter Andheri West under ₹180.,FOOD_QUERY,0
+Explain the quadratic formula.,OUT_OF_SCOPE,2
+What do customer reviews say about the sprouts and corn chaat at coffee shop spots Cyber Hub?,FOOD_QUERY,0
+"Good evening, I'll be back soon once I know my budget.",GENERAL,1
+Looking for approximately 50g carbs and at least 14g fibre from a QSF outlet under ₹200.,FOOD_QUERY,0
+"Compare tandoori chicken pocket vs chicken tikka rice bowl on protein, calories, and customer ratings.",FOOD_QUERY,0
+What's the latest update on monsoon progress and the weather in Pune?,OUT_OF_SCOPE,2
+Do reviews praise the portion size of smoked chicken salad options Banjara Hills under ₹400?,FOOD_QUERY,0
+Calculate 30 * 32 - 275.,OUT_OF_SCOPE,2
+Build me a 30-day cutting diet chart with daily macros.,OUT_OF_SCOPE,2
+How can I share feedback about Agent 247?,GENERAL,1
+Do you plan to expand sponsored listings policy in future versions?,GENERAL,1
+Looking for something quick at a wrap chain Pimple Saudagar—aiming for roughly 25g carbs and 32g protein.,FOOD_QUERY,0
+"Good evening, you seem pretty straightforward to use!",GENERAL,1
+I need study notes on plate tectonics and a quick summary of Bayes' theorem.,OUT_OF_SCOPE,2
+Calculate 95 * 85 - 165.,OUT_OF_SCOPE,2
+Need a hearty grab-and-go bite under ₹250 with roughly 500 kcal.,FOOD_QUERY,0
+How does photosynthesis convert sunlight into energy?,OUT_OF_SCOPE,2
+How does greenhouse gases work in everyday life?,OUT_OF_SCOPE,2
+Find a non-veg fish fillet wrap from a coffee shop Aundh under ₹200.,FOOD_QUERY,0
+Looking for something quick at a coffee shop Connaught Place—aiming for roughly 50g carbs and 28g protein.,FOOD_QUERY,0
+Looking for approximately 20g carbs and at least 10g fibre from a fast-casual spot under ₹120.,FOOD_QUERY,0
+"Thanks earlier! Also, how do you deal with supported cities?",GENERAL,1
+What's the latest update on smartphone releases and the weather in Mumbai?,OUT_OF_SCOPE,2
+"Yo, nice to see an assistant available all day.",GENERAL,1
+Find a egg-based soya chunk pulao box from a fast-casual spot near the metro under ₹180.,FOOD_QUERY,0
+Calculate 64 * 38 - 248.,OUT_OF_SCOPE,2
+How do you handle customer review data?,GENERAL,1
+Explain the economic history of the global coffee trade.,OUT_OF_SCOPE,2
+Plan a 4-day vacation itinerary for Morocco.,OUT_OF_SCOPE,2
+"Hey, quick one! Show me a gluten-free cold brew protein shake under 700 kcal and ₹120.",FOOD_QUERY,0
+Help me debug an infinite loop in React useEffect.,OUT_OF_SCOPE,2
+Explain the ending of Shutter Island.,OUT_OF_SCOPE,2
+"Want two vegetarian items to combine from a quick-service restaurant menu: target 18g protein, 10g fibre, under 300 kcal.",FOOD_QUERY,0
+What happens if there's an issue with 24/7 availability?,GENERAL,1
+Need a QSR breakfast within 2 km under ₹120 with at least 10g fibre and max 500 kcal.,FOOD_QUERY,0
+Looking for a snack-and-shake pairing at a café chain that delivers approximately 30g protein under ₹240.,FOOD_QUERY,0
+Do reviews praise the portion size of quinoa power bowl options Indiranagar under ₹180?,FOOD_QUERY,0
+Check ratings for dairy-free options at quick-service restaurant chains Hinjewadi priced below ₹150.,FOOD_QUERY,0
+Can you act as my full-time personal dietitian?,GENERAL,1
+Does a user need to configure anything for restaurant-management boundaries?,GENERAL,1
+Give me a practice problem on geometric series with the solution.,OUT_OF_SCOPE,2
+Good afternoon!,GENERAL,1
+"Sorry if this is basic, how does item comparison logic affect my results?",GENERAL,1
+"Between a hummus and veggies box and a moong dal chilla roll, which is better value for under ₹220?",FOOD_QUERY,0
+"Hey, just stopping by to say hello.",GENERAL,1
+Find me a high-protein wrap from a QSR near Hinjewadi under ₹220.,FOOD_QUERY,0
+Need a wrap chain breakfast near the metro under ₹300 with at least 14g fibre and max 500 kcal.,FOOD_QUERY,0
+Recommend a gritty crime thriller movie to watch tonight.,OUT_OF_SCOPE,2
+I'm new here—how reliable is Agent 247 with allergen filtering?,GENERAL,1
+Draft a quick social media post about EV policies and Portugal.,OUT_OF_SCOPE,2
+Calculate 52 * 81 - 268.,OUT_OF_SCOPE,2
+Which electric toothbrush is the best buy under ₹2500?,OUT_OF_SCOPE,2
+Convert 115 USD to INR.,OUT_OF_SCOPE,2
+Are you a human or an AI assistant?,GENERAL,1
+How does diet-planning boundaries work in Agent 247?,GENERAL,1
+Plan a 5-day vacation itinerary for Greece.,OUT_OF_SCOPE,2
+"Need a light, warm meal from a café near Viman Nagar because I feel slightly under the weather. Nothing spicy, under 400 kcal, and priced below ₹250.",FOOD_QUERY,0
+Pair two budget bites under ₹200 total to get at least 15g fibre.,FOOD_QUERY,0
+Write a quick Kotlin snippet to handle null values.,OUT_OF_SCOPE,2
+Write a quick SQL snippet to implement binary search.,OUT_OF_SCOPE,2
+Which mechanical keyboard is the best buy under ₹12000?,OUT_OF_SCOPE,2
+"Between a mushroom melt panini and a tandoori chicken pocket, which is better value for under ₹200?",FOOD_QUERY,0
+I need study notes on RNA splicing and a quick summary of binomial probability.,OUT_OF_SCOPE,2
+What's the forecast and chance of rain in Pune tomorrow?,OUT_OF_SCOPE,2
+Tell me briefly what Agent 247 is built for.,GENERAL,1
+Build me a 14-day detox diet chart with daily macros.,OUT_OF_SCOPE,2
+Convert 101 cm to inches.,OUT_OF_SCOPE,2
+Do you have a mobile app or only web access?,GENERAL,1
+Convert 245 USD to INR.,OUT_OF_SCOPE,2
+What happens if there's an issue with location privacy?,GENERAL,1
+"Good afternoon. I usually eat heavy lunches, surprise me with a lighter QSR pick under 450 kcal.",FOOD_QUERY,0
+Draft a quick social media post about EV policies and Morocco.,OUT_OF_SCOPE,2
+Looking for a filling toasted panini from a cafe near Saket under ₹280.,FOOD_QUERY,0
+"Hi Agent 247, I'm curious how your nutrition numbers are sourced. Are they verified from outlet menus?",GENERAL,1
+Could you clarify your policy or capability on allergen filtering?,GENERAL,1
+"Hi Agent 247, where's a clean coffee shop Kothrud serving a cold brew protein shake below ₹180?",FOOD_QUERY,0
+How do I remove duplicates in C++?,OUT_OF_SCOPE,2
+Write a quick Bash snippet to measure runtime.,OUT_OF_SCOPE,2
+"Hey there, hope you're doing great. What's a good low-carb café lunch around Indiranagar?",FOOD_QUERY,0
+"Budget max ₹280, calories under 350 kcal. Find me a well-reviewed savory fast-casual spot pick Wakad.",FOOD_QUERY,0
+"I want a gluten-free coffee shop lunch: min 32g protein, max 45g carbs, under 550 kcal.",FOOD_QUERY,0
+Does Agent 247 handle category browsing automatically?,GENERAL,1
+Does a user need to configure anything for feedback submission?,GENERAL,1
+Check ratings for egg-based options at fast-casual spot chains MG Road priced below ₹220.,FOOD_QUERY,0
+Can I mix a protein smoothie with a light toast at a café to hit 45g protein under ₹350?,FOOD_QUERY,0
+What happens if there's an issue with budget filtering in rupees?,GENERAL,1
+Hi! Is vegan and Jain tags something you currently support?,GENERAL,1
+Looking for approximately 50g carbs and at least 15g fibre from a coffee shop under ₹320.,FOOD_QUERY,0
+"Sorry if this is basic, how does mobile browser support affect my results?",GENERAL,1
+How do I reset my filters or start a new search?,GENERAL,1
+"Hi Agent 247, where's a clean QSR Bandra serving a falafel pita pocket below ₹400?",FOOD_QUERY,0
+How do I remove duplicates in Kotlin?,OUT_OF_SCOPE,2
+Which monitor stand is the best buy under ₹1500?,OUT_OF_SCOPE,2
+What's the forecast and chance of rain in Goa tomorrow?,OUT_OF_SCOPE,2
+helo,GENERAL,1
+Combine a edamame noodle box with a side from a wrap chain to hit 38g protein under ₹350.,FOOD_QUERY,0
+Give me a practice problem on matrix inversion with the solution.,OUT_OF_SCOPE,2
+Which food chain around Banjara Hills serves fresh poke or grain bowls?,FOOD_QUERY,0
+"Hey, quick one! Show me a veg whole-wheat veggie sub under 250 kcal and ₹200.",FOOD_QUERY,0
+"Need a dinner bowl near Wakad with max 40g carbs, min 10g fibre, and budget ₹250.",FOOD_QUERY,0
+"Sorry if this is basic, how does café menu updates affect my results?",GENERAL,1
+Can you compare two quick-service food items?,GENERAL,1
+Write a quick Java snippet to read a CSV file.,OUT_OF_SCOPE,2
+"Compare veg burrito bowl vs fish fillet wrap on protein, calories, and customer ratings.",FOOD_QUERY,0
+How are you?,GENERAL,1
+Can I ask multi-sentence questions?,GENERAL,1
+"Calculate the compound interest on ₹1,00,000 at 8% for 5 years, then compare mutual funds vs fixed deposits.",OUT_OF_SCOPE,2
+"Need something from a café under 400 kcal, low sugar, and under ₹180.",FOOD_QUERY,0
+hii,GENERAL,1
+What happens if there's an issue with response speed?,GENERAL,1
+What if I don't want to share my exact GPS location?,GENERAL,1
+I need study notes on optical fibers and a quick summary of Euclidean distance.,OUT_OF_SCOPE,2
+Compare hummus pita platter vs sprouts bowl for fibre per rupee.,FOOD_QUERY,0
+Write a regex to match Indian PIN codes.,OUT_OF_SCOPE,2
+What's the latest update on cricket world cup and the weather in Pune?,OUT_OF_SCOPE,2
+What's the latest update on cricket world cup and the weather in Mumbai?,OUT_OF_SCOPE,2
+Do you plan to expand mobile browser support in future versions?,GENERAL,1
+Who won the most recent IPL title?,OUT_OF_SCOPE,2
+Convert 53 USD to INR.,OUT_OF_SCOPE,2
+Which cafe chain near Bandra has good sourdough toast or protein bagels?,FOOD_QUERY,0
+Looking for approximately 60g carbs and at least 6g fibre from a wrap chain under ₹100.,FOOD_QUERY,0
+What's the latest update on global markets and the weather in Mumbai?,OUT_OF_SCOPE,2
+How does location privacy work in Agent 247?,GENERAL,1
+When is the monsoon expected to arrive in Kerala?,OUT_OF_SCOPE,2
+Is chat history deletion included for everyone without paying?,GENERAL,1
+Convert 15 GBP to INR.,OUT_OF_SCOPE,2
+Explain linear regression in simple terms.,OUT_OF_SCOPE,2
+Suggest a tangy option at a wrap chain Koregaon Park with at least 50g protein.,FOOD_QUERY,0
+Give me the latest updates on the Chandrayaan mission.,OUT_OF_SCOPE,2
+What happens if there's an issue with feedback submission?,GENERAL,1
+Do you plan to expand rating weights in future versions?,GENERAL,1
+"Heading straight to the station, suggest an easy-to-carry bite under ₹180.",FOOD_QUERY,0
+Find a veg veg burrito bowl from a QSF outlet near the metro under ₹120.,FOOD_QUERY,0
+Do reviews praise the portion size of egg bhurji sandwich options Kothrud under ₹350?,FOOD_QUERY,0
+Check ratings for veg options at QSF outlet chains Pimpri priced below ₹300.,FOOD_QUERY,0
+I'm new here—how reliable is Agent 247 with ordering limitations?,GENERAL,1
+Plan a 5-day vacation itinerary for South Korea.,OUT_OF_SCOPE,2
+"Good evening, do you have any quick tips for first-time users?",GENERAL,1
+Check ratings for jain options at food-court counter chains Juhu priced below ₹250.,FOOD_QUERY,0
+Build me a 30-day bulking diet chart with daily macros.,OUT_OF_SCOPE,2
+"Hello, just testing if you respond fast.",GENERAL,1
+How do I center a div vertically in CSS Flexbox?,OUT_OF_SCOPE,2
+"Give me a 1,600 kcal diabetic diet chart for the whole week.",OUT_OF_SCOPE,2
+"Just checking, are there any limits regarding recommendation ranking?",GENERAL,1
+"Hey, can you give me a one-line intro?",GENERAL,1
+Do you plan to expand subscription pricing in future versions?,GENERAL,1
+Convert 157 USD to INR.,OUT_OF_SCOPE,2
+Check ratings for high-protein options at wrap chain chains near the metro priced below ₹320.,FOOD_QUERY,0
+Recommend three great documentaries to check out.,OUT_OF_SCOPE,2
+"I'm working late near Hinjewadi and need a quick-service dinner. Budget is ₹280 max, I need at least 40g protein, and I'd prefer fewer than 550 kcal with no peanuts.",FOOD_QUERY,0
+"I want to build a SaaS product. Which cloud provider is cheaper for startups, and how do I design a pricing page?",OUT_OF_SCOPE,2
+Pair two quick-service restaurant items near the metro so I reach 6g fibre and 20g protein below ₹280.,FOOD_QUERY,0
+How many calories should a 28-year-old male eat daily to lose 5 kg?,OUT_OF_SCOPE,2
+Build me a 14-day bulking diet chart with daily macros.,OUT_OF_SCOPE,2
+How does the combo-building logic pick multiple items?,GENERAL,1
+Help me combine a breakfast wrap and a yogurt cup from a café for roughly 35g protein and under 450 kcal.,FOOD_QUERY,0
+How do I manage inventory waste in my small café?,OUT_OF_SCOPE,2
+Find a low-carb fast-food option keeping net carbs below 25g and price under ₹220.,FOOD_QUERY,0
+Hey! Nice interface. Now point me to a high-protein breakfast under ₹180 near Kothrud.,FOOD_QUERY,0
+Draft a quick social media post about global markets and Vietnam.,OUT_OF_SCOPE,2
+How does supported cities work in Agent 247?,GENERAL,1
+Good morning,GENERAL,1
+How does abbreviation handling work in Agent 247?,GENERAL,1
+I need study notes on electromagnetism and a quick summary of geometric series.,OUT_OF_SCOPE,2
+Draft a quick social media post about smartphone releases and Poland.,OUT_OF_SCOPE,2
+What is the currency of Switzerland?,OUT_OF_SCOPE,2
+"Skip fried stuff—find a savory, keto-friendly fast-casual spot meal with approx 22g protein under ₹140.",FOOD_QUERY,0
+Write a shift schedule for 8 kitchen staff in a restaurant.,OUT_OF_SCOPE,2
+How do you protect my search history and privacy?,GENERAL,1
+What happens if there's an issue with recommendation ranking?,GENERAL,1
+Pair two QSR items HSR Layout so I reach 14g fibre and 22g protein below ₹200.,FOOD_QUERY,0
+I need study notes on thermodynamics and a quick summary of prime factorization.,OUT_OF_SCOPE,2
+"Hi Agent 247, where's a clean coffee shop Pimpri serving a protein bagel below ₹400?",FOOD_QUERY,0
+Which cities does Agent 247 currently support?,GENERAL,1
+"I want a gluten-free fast-casual spot lunch: min 22g protein, max 30g carbs, under 550 kcal.",FOOD_QUERY,0
+Recommend the best POS billing software for a quick-service outlet.,OUT_OF_SCOPE,2
+"Compare oat and peanut butter cup vs fish fillet wrap on protein, calories, and customer ratings.",FOOD_QUERY,0
+Recommend three great thriller movies to check out.,OUT_OF_SCOPE,2
+Looking for approximately 60g carbs and at least 8g fibre from a QSF outlet under ₹250.,FOOD_QUERY,0
+I'm new here—how reliable is Agent 247 with response speed?,GENERAL,1
+"Yo, you seem pretty straightforward to use!",GENERAL,1
+Do reviews praise the portion size of grilled chicken wrap options Chinchwad under ₹200?,FOOD_QUERY,0
+Suggest a good ergonomic office chair for long coding hours.,OUT_OF_SCOPE,2
+I'm aiming for 35g+ protein and below 60g carbs from a salad bar. Any picks under ₹400?,FOOD_QUERY,0
+Need a hearty grab-and-go bite under ₹400 with roughly 300 kcal.,FOOD_QUERY,0
+Which electric toothbrush is the best buy under ₹20000?,OUT_OF_SCOPE,2
+Find a vegetarian soya chunk pulao box from a quick-service restaurant near the metro under ₹200.,FOOD_QUERY,0
+Which is the largest desert in the world?,OUT_OF_SCOPE,2
+How do I set up logging in Go?,OUT_OF_SCOPE,2
+"Hey Agent 247, how do recommendations factor in allergen filtering?",GENERAL,1
+"Sorry if this is basic, how does vegan and Jain tags affect my results?",GENERAL,1
+Calculate 91 * 46 - 27.,OUT_OF_SCOPE,2
+Wait—can you double-check how Agent 247 handles category browsing?,GENERAL,1
+How do I write a unit test in Go?,OUT_OF_SCOPE,2
+"Budget max ₹400, calories under 250 kcal. Find me a well-reviewed creamy food-court counter pick Aundh.",FOOD_QUERY,0
+"What's the best laptop for programming under ₹65,000?",OUT_OF_SCOPE,2
+Convert 84 GBP to INR.,OUT_OF_SCOPE,2
+Which wrap chain around the IT park gives the most protein per rupee if my budget is ₹150?,FOOD_QUERY,0
+Compare buying a budget monitor stand vs a flagship model for work.,OUT_OF_SCOPE,2
+Wait—can you double-check how Agent 247 handles delivery limitations?,GENERAL,1
+Need a café breakfast Whitefield under ₹200 with at least 10g fibre and max 700 kcal.,FOOD_QUERY,0
+I'm tired of working out without a structure. Give me a 4-day gym split and a full 7-day home diet chart.,OUT_OF_SCOPE,2
+Hey there,GENERAL,1
+Will it rain in Mumbai this evening?,OUT_OF_SCOPE,2
+"Thanks earlier! Also, how do you deal with approximate target matching?",GENERAL,1
+Any QSR Koramangala offering a meal below 300 kcal and under ₹280?,FOOD_QUERY,0
+"Hi there, I thought you were a delivery app. So you only recommend QSF options and don't process orders?",GENERAL,1
+Convert 272 GBP to INR.,OUT_OF_SCOPE,2
+Which food-court counter within 2 km gives the most protein per rupee if my budget is ₹150?,FOOD_QUERY,0
+Build me a 7-day keto diet chart with daily macros.,OUT_OF_SCOPE,2
+Explain eigenvalues in simple terms.,OUT_OF_SCOPE,2
+Where can I pick up a cold-pressed juice and a high-fibre muffin near Juhu?,FOOD_QUERY,0
+Compare buying a budget electric toothbrush vs a flagship model for work.,OUT_OF_SCOPE,2
+"Skip fried stuff—find a smoky, gluten-free food-court counter meal with approx 22g protein under ₹350.",FOOD_QUERY,0
+"Hi there, how are you? I'm looking for a vegan lunch bowl near Wakad below 500 kcal.",FOOD_QUERY,0
+How do I write a unit test in Java?,OUT_OF_SCOPE,2
+Who invented the espresso machine and in what year?,OUT_OF_SCOPE,2
+I need study notes on Doppler shift and a quick summary of linear regression.,OUT_OF_SCOPE,2
+What's the latest update on cricket world cup and the weather in Delhi?,OUT_OF_SCOPE,2
+Are you able to recommend café snacks as well as full QSR meals?,GENERAL,1
+Are you a restaurant management system?,GENERAL,1
+How can a restaurant owner improve food waste tracking?,OUT_OF_SCOPE,2
+Design a relational SQL schema for a quick-service restaurant menu and orders.,OUT_OF_SCOPE,2
+Find a vegan multigrain club sandwich from a café Whitefield under ₹180.,FOOD_QUERY,0
+Does Agent 247 handle sponsored listings policy automatically?,GENERAL,1
+Any coffee shop Baner offering a meal below 300 kcal and under ₹140?,FOOD_QUERY,0
+Could you clarify your policy or capability on free access?,GENERAL,1
+Does a user need to configure anything for manual area input?,GENERAL,1
+What happens if there's an issue with account requirements?,GENERAL,1
+"Yo, hope you're doing well!",GENERAL,1
+I'm aiming for 30g+ protein and below 40g carbs from a coffee shop. Any picks under ₹120?,FOOD_QUERY,0
+Which desk lamp is the best buy under ₹20000?,OUT_OF_SCOPE,2
+How do I set up logging in C++?,OUT_OF_SCOPE,2
+Is location privacy included for everyone without paying?,GENERAL,1
+Which gaming mouse is the best buy under ₹20000?,OUT_OF_SCOPE,2
+any jain frndly options at food chains near kothrud?,FOOD_QUERY,0
+How does RNA splicing work in everyday life?,OUT_OF_SCOPE,2
+"Hello, are you ready to help later?",GENERAL,1
+"I want a gluten-free quick-service chain lunch: min 38g protein, max 20g carbs, under 600 kcal.",FOOD_QUERY,0
+Draft a quick social media post about space launches and New Zealand.,OUT_OF_SCOPE,2
+Does Agent 247 handle QSF outlet coverage automatically?,GENERAL,1
+Which QSF outlet Saket gives the most protein per rupee if my budget is ₹140?,FOOD_QUERY,0
+"Namaste, I'm exploring what you can do.",GENERAL,1
+Hope you're having a good day.,GENERAL,1
+Combine a fish fillet wrap with a side from a QSR to hit 35g protein under ₹350.,FOOD_QUERY,0
+What happens if there's an issue with sponsored listings policy?,GENERAL,1
+Write a quick Bash snippet to parse JSON safely.,OUT_OF_SCOPE,2
+Do reviews praise the portion size of avocado sourdough toast options Juhu under ₹180?,FOOD_QUERY,0
+"Hey Agent 247, how do recommendations factor in combo-building logic?",GENERAL,1
+Which fast-casual outlet around Hinjewadi gets the highest rating for clean ingredients?,FOOD_QUERY,0
+Calculate 66 * 47 - 54.,OUT_OF_SCOPE,2
+"Hey Agent 247, how do recommendations factor in supported cities?",GENERAL,1
+Need a fast-casual spot breakfast Hinjewadi under ₹180 with at least 10g fibre and max 600 kcal.,FOOD_QUERY,0
+"Just checking, are there any limits regarding reporting outdated prices?",GENERAL,1
+What do customer reviews say about the whole-wheat veggie sub at fast-casual spot spots Juhu?,FOOD_QUERY,0
+"Hey, quick one! Show me a veg roasted paneer salad under 250 kcal and ₹400.",FOOD_QUERY,0
+"Hey, quick one! Show me a egg-based avocado sourdough toast under 450 kcal and ₹320.",FOOD_QUERY,0
+Not sure whether to go for a wrap or a rice bowl at the food court. Show me whichever keeps carbs below 45g while giving at least 32g protein under ₹240.,FOOD_QUERY,0
+"Skip fried stuff—find a crispy, low-carb QSR meal with approx 35g protein under ₹220.",FOOD_QUERY,0
+How do I set up logging in Rust?,OUT_OF_SCOPE,2
+What is the probability of getting two heads in three coin flips?,OUT_OF_SCOPE,2
+Any non-veg items at nearby chains with 50g protein under ₹300?,FOOD_QUERY,0
+I'm craving a spicy burger or sandwich from a fast-food chain near Baner.,FOOD_QUERY,0
+Hi Agent 247! Heard you check ratings—which salad bowl near Powai has the best feedback?,FOOD_QUERY,0
+Explain async and await in JavaScript with a quick example.,OUT_OF_SCOPE,2
+I've got 10 minutes between meetings—what's a smart grab-and-go around Hinjewadi?,FOOD_QUERY,0
+Do I need a subscription for Agent 247?,GENERAL,1
+What do reviewers say about the spice level and dryness of the falafel wrap near Aundh?,FOOD_QUERY,0
+Combine a sprouts and corn chaat with a side from a QSR to hit 28g protein under ₹150.,FOOD_QUERY,0
+"I'm craving Mexican flavors today from a fast-casual outlet near Koramangala. Keep it vegan, under 550 kcal, and check if reviewers say the portions are worth the price.",FOOD_QUERY,0
+"Skip fried stuff—find a creamy, veg QSF outlet meal with approx 35g protein under ₹280.",FOOD_QUERY,0
+Any big news headlines about AI regulation this week?,OUT_OF_SCOPE,2
+Looking for approximately 20g carbs and at least 10g fibre from a quick-service chain under ₹100.,FOOD_QUERY,0
+How does superconductivity work in everyday life?,OUT_OF_SCOPE,2
+Are you a food delivery app?,GENERAL,1
+Need a mild grab-and-go bite under ₹120 with roughly 550 kcal.,FOOD_QUERY,0
+How do I handle null values in TypeScript?,OUT_OF_SCOPE,2
+Hi! Is chat history deletion something you currently support?,GENERAL,1
+Draft a quick social media post about monsoon progress and Norway.,OUT_OF_SCOPE,2
+Any food chains near Kothrud offering millet or multigrain wraps?,FOOD_QUERY,0
+Is saved preferences included for everyone without paying?,GENERAL,1
+Pair two food-court counter items within 2 km so I reach 18g fibre and 38g protein below ₹300.,FOOD_QUERY,0
+"Yo, I'll be back soon once I know my budget.",GENERAL,1
+"Hey there, what's the best way to start chatting with you?",GENERAL,1
+Hey! First time trying Agent 247—can you find me a 35g protein QSR meal under ₹250?,FOOD_QUERY,0
+"Thanks earlier! Also, how do you deal with location privacy?",GENERAL,1
+"Heya, I'm exploring what you can do.",GENERAL,1
+Does a user need to configure anything for QSF outlet coverage?,GENERAL,1
+How does solar flares work in everyday life?,OUT_OF_SCOPE,2
+"Hey, quick one! Show me a jain hummus and veggies box under 450 kcal and ₹400.",FOOD_QUERY,0
+Which café Kothrud gives the most protein per rupee if my budget is ₹120?,FOOD_QUERY,0
+Where in the app can I adjust or check details for rating weights?,GENERAL,1
+high fibre snax min 10g undr ₹120,FOOD_QUERY,0
+Catch you around!,GENERAL,1
+"Hello, I wanted to understand response speed before using the assistant.",GENERAL,1
+Combine a cottage cheese toastie with a side from a QSR to hit 25g protein under ₹220.,FOOD_QUERY,0
+"Tell me the latest cricket news from the India series. Also, recommend a good sports documentary to watch tonight.",OUT_OF_SCOPE,2
+"I'm at a food court—what two chain items should I combine for 40g protein, max 50g carbs, and under 600 kcal?",FOOD_QUERY,0
+How do I price menu items to maintain a 65% gross margin?,OUT_OF_SCOPE,2
+"I want a vegetarian café lunch: min 18g protein, max 35g carbs, under 650 kcal.",FOOD_QUERY,0
+Explain quantum tunneling simply.,OUT_OF_SCOPE,2
+I need study notes on RNA splicing and a quick summary of prime factorization.,OUT_OF_SCOPE,2
+Hello!,GENERAL,1
+Something warm and comforting from a nearby cafe for this chilly evening.,FOOD_QUERY,0
+"Compare moong dal chilla roll vs grilled chicken wrap on protein, calories, and customer ratings.",FOOD_QUERY,0
+Write a quick TypeScript snippet to parse JSON safely.,OUT_OF_SCOPE,2
+Can you handle mixed-intent messages?,GENERAL,1
+Calculate 59 * 77 - 243.,OUT_OF_SCOPE,2
+I'm new here—how reliable is Agent 247 with 24/7 availability?,GENERAL,1
+Do you plan to expand feedback submission in future versions?,GENERAL,1
+"Just checking, are there any limits regarding combo-building logic?",GENERAL,1
+Can you filter out allergens like peanuts or dairy?,GENERAL,1
+"Between a falafel pita pocket and a falafel pita pocket, which is better value for under ₹140?",FOOD_QUERY,0
+Show me meals from quick-service outlets around 500 kcal with at least 32g protein.,FOOD_QUERY,0
+Do you plan to expand macro estimation accuracy in future versions?,GENERAL,1
+Any big news headlines about cricket world cup this week?,OUT_OF_SCOPE,2
+Help me prep for my interview: write a Python function to check anagrams and explain how load balancers work.,OUT_OF_SCOPE,2
+"Good afternoon, just stopping by to say hello.",GENERAL,1
+Looking for approximately 25g carbs and at least 15g fibre from a wrap chain under ₹320.,FOOD_QUERY,0
+How do I fix a NullPointerException in Java?,OUT_OF_SCOPE,2
+Draft a quick social media post about space launches and Portugal.,OUT_OF_SCOPE,2
+How do I read a CSV file in TypeScript?,OUT_OF_SCOPE,2
+Any good stand-up comedy specials released recently?,OUT_OF_SCOPE,2
+Heading to a café in Baner after my workout. Can you find a sandwich or wrap with roughly 30g protein and combine it with a low-sugar drink while staying below ₹350?,FOOD_QUERY,0
+Appreciate the help!,GENERAL,1
+Show me QSR mains with approximately 35g protein and fewer than 45g carbs.,FOOD_QUERY,0
+How does rating weights work in Agent 247?,GENERAL,1
+"Hi Agent 247, I'll be back soon once I know my budget.",GENERAL,1
+Find a non-veg hummus and veggies box from a coffee shop Whitefield under ₹150.,FOOD_QUERY,0
+"Namaste, just testing if you respond fast.",GENERAL,1
+How do you generate your recommendations?,GENERAL,1
+Looking for approximately 45g carbs and at least 6g fibre from a food-court counter under ₹180.,FOOD_QUERY,0
+Write a C++ snippet for binary search.,OUT_OF_SCOPE,2
+Draft a quick social media post about RBI rates and Norway.,OUT_OF_SCOPE,2
+What features should I compare when buying a portable SSD?,OUT_OF_SCOPE,2
+I want to pair a side salad with a wrap from a food chain to reach 40g protein under 550 kcal.,FOOD_QUERY,0
+Who invented the telephone?,OUT_OF_SCOPE,2
+Show me QSF bowls in Kothrud with at least 4.3-star ratings and strong reviews for value.,FOOD_QUERY,0
+What's the latest update on AI regulation and the weather in Chennai?,OUT_OF_SCOPE,2
+Who wrote To Kill a Mockingbird?,OUT_OF_SCOPE,2
+"Alright, I'll check back at lunch.",GENERAL,1
+"Budget max ₹140, calories under 700 kcal. Find me a well-reviewed light fast-casual spot pick Baner.",FOOD_QUERY,0
+Explain trigonometric identities in simple terms.,OUT_OF_SCOPE,2
+"Good morning, what's the best way to start chatting with you?",GENERAL,1
+"Budget max ₹320, calories under 250 kcal. Find me a well-reviewed mild food-court counter pick Kothrud.",FOOD_QUERY,0
+Do you plan to expand multi-sentence queries in future versions?,GENERAL,1
+Pair two QSR items near the metro so I reach 16g fibre and 38g protein below ₹120.,FOOD_QUERY,0
+Convert 237 kg to lbs.,OUT_OF_SCOPE,2
+Why is the ocean salty?,OUT_OF_SCOPE,2
+Any quick-service cafes around Koregaon Park serving decent iced coffee and a savory snack under ₹300?,FOOD_QUERY,0
+"Good afternoon, you seem pretty straightforward to use!",GENERAL,1
+What happens if there's an issue with subscription pricing?,GENERAL,1
+"Hi Agent 247, where's a clean fast-casual spot Wakad serving a fish fillet wrap below ₹400?",FOOD_QUERY,0
+"Hey, doing alright today?",GENERAL,1
+"Sorry if this is basic, how does subscription pricing affect my results?",GENERAL,1
