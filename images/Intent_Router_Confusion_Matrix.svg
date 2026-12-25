@@ -1,0 +1,89 @@
+<svg width="860" height="390" viewBox="0 0 860 390" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      700&amp;family=Poppins:wght@400;500;600&amp;display=swap');
+    </style>
+    <linearGradient id="scaleGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FF3B30" />
+      <stop offset="50%" stop-color="#7A1D18" />
+      <stop offset="100%" stop-color="#1E1E1E" />
+    </linearGradient>
+    <linearGradient id="barSweep" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+      <animateTransform attributeName="gradientTransform" type="translate" values="0 -1.2; 0 1.2; 0 1.2" keyTimes="0; 0.55; 1" dur="4.2s" repeatCount="indefinite" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect width="860" height="390" rx="12" fill="#151515" />
+
+  
+  <text x="468" y="370" text-anchor="middle" font-family="&#39;Poppins&#39;, sans-serif" font-size="12" font-weight="500" fill="#8A8A8A" letter-spacing="1">PREDICTED LABEL</text>
+  <text x="54" y="168" text-anchor="middle" font-family="&#39;Poppins&#39;, sans-serif" font-size="12" font-weight="500" fill="#8A8A8A" letter-spacing="1" transform="rotate(-90 54 168)">TRUE LABEL</text>
+
+  
+  <g font-family="&#39;Poppins&#39;, sans-serif" font-size="13" font-weight="500" fill="#ECECEC" text-anchor="end">
+    <text x="214" y="86">FOOD_QUERY</text>
+    <text x="214" y="172">GENERAL</text>
+    <text x="214" y="258">OUT_OF_SCOPE</text>
+  </g>
+
+  
+  <g font-family="&#39;Poppins&#39;, sans-serif" font-size="13" font-weight="500" fill="#ECECEC" text-anchor="middle">
+    <text x="308" y="330">FOOD_QUERY</text>
+    <text x="468" y="330">GENERAL</text>
+    <text x="628" y="330">OUT_OF_SCOPE</text>
+  </g>
+
+  
+  <rect x="234" y="42" width="148" height="76" rx="8" fill="#FF3B30" />
+  <rect x="234" y="42" width="148" height="76" rx="8" fill="none" stroke="#FFFFFF" stroke-width="1.2" stroke-opacity="0.25">
+    <animate attributeName="stroke-opacity" values="0.15;0.75;0.15" dur="3.6s" begin="0s" repeatCount="indefinite" />
+  </rect>
+  <text x="308" y="90" text-anchor="middle" font-family="&#39;Oswald&#39;, sans-serif" font-size="34" font-weight="700" fill="#FFFFFF">99</text>
+
+  <rect x="394" y="42" width="148" height="76" rx="8" fill="#231919" stroke="#332222" stroke-width="1" />
+  <text x="468" y="90" text-anchor="middle" font-family="&#39;Oswald&#39;, sans-serif" font-size="28" font-weight="600" fill="#FF6B63">1</text>
+
+  <rect x="554" y="42" width="148" height="76" rx="8" fill="#1C1C1C" stroke="#262626" stroke-width="1" />
+  <text x="628" y="90" text-anchor="middle" font-family="&#39;Oswald&#39;, sans-serif" font-size="28" font-weight="600" fill="#4A4A4A">0</text>
+
+  
+  <rect x="234" y="128" width="148" height="76" rx="8" fill="#231919" stroke="#332222" stroke-width="1" />
+  <text x="308" y="176" text-anchor="middle" font-family="&#39;Oswald&#39;, sans-serif" font-size="28" font-weight="600" fill="#FF6B63">1</text>
+
+  <rect x="394" y="128" width="148" height="76" rx="8" fill="#F2382E" />
+  <rect x="394" y="128" width="148" height="76" rx="8" fill="none" stroke="#FFFFFF" stroke-width="1.2" stroke-opacity="0.25">
+    <animate attributeName="stroke-opacity" values="0.15;0.75;0.15" dur="3.6s" begin="1.2s" repeatCount="indefinite" />
+  </rect>
+  <text x="468" y="176" text-anchor="middle" font-family="&#39;Oswald&#39;, sans-serif" font-size="34" font-weight="700" fill="#FFFFFF">97</text>
+
+  <rect x="554" y="128" width="148" height="76" rx="8" fill="#2B1B1B" stroke="#3F2424" stroke-width="1" />
+  <text x="628" y="176" text-anchor="middle" font-family="&#39;Oswald&#39;, sans-serif" font-size="28" font-weight="600" fill="#FF5A52">2</text>
+
+  
+  <rect x="234" y="214" width="148" height="76" rx="8" fill="#1C1C1C" stroke="#262626" stroke-width="1" />
+  <text x="308" y="262" text-anchor="middle" font-family="&#39;Oswald&#39;, sans-serif" font-size="28" font-weight="600" fill="#4A4A4A">0</text>
+
+  <rect x="394" y="214" width="148" height="76" rx="8" fill="#1C1C1C" stroke="#262626" stroke-width="1" />
+  <text x="468" y="262" text-anchor="middle" font-family="&#39;Oswald&#39;, sans-serif" font-size="28" font-weight="600" fill="#4A4A4A">0</text>
+
+  <rect x="554" y="214" width="148" height="76" rx="8" fill="#FF3B30" />
+  <rect x="554" y="214" width="148" height="76" rx="8" fill="none" stroke="#FFFFFF" stroke-width="1.2" stroke-opacity="0.25">
+    <animate attributeName="stroke-opacity" values="0.15;0.75;0.15" dur="3.6s" begin="2.4s" repeatCount="indefinite" />
+  </rect>
+  <text x="628" y="262" text-anchor="middle" font-family="&#39;Oswald&#39;, sans-serif" font-size="34" font-weight="700" fill="#FFFFFF">100</text>
+
+  
+  <rect x="752" y="42" width="16" height="248" rx="4" fill="url(#scaleGrad)" />
+  <rect x="752" y="42" width="16" height="248" rx="4" fill="url(#barSweep)" />
+  <g font-family="&#39;Poppins&#39;, sans-serif" font-size="11" font-weight="400" fill="#8A8A8A">
+    <text x="778" y="49">100</text>
+    <text x="778" y="110">75</text>
+    <text x="778" y="171">50</text>
+    <text x="778" y="232">25</text>
+    <text x="778" y="291">0</text>
+  </g>
+</svg>

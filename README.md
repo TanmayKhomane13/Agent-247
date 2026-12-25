@@ -231,6 +231,38 @@ flowchart TD
     linkStyle default stroke:#FF3B30,stroke-width:1.5px     
 ```
 
+## Model Evaluation
+
+### 1. Intent Router
+
+The Agent 247 intent router uses a fine-tuned DistilBERT model with LoRA to classify user queries into three intent classes: `FOOD_QUERY`, `GENERAL` and `OUT_OF_SCOPE`.
+
+#### Evaluation Setup
+
+| Parameter | Value |
+|---|---|
+| Base Model | `distilbert-base-uncased` |
+| Fine-tuning | LoRA |
+| Dataset Size | 1,500 samples |
+| Training Set | 1,200 samples (80%) |
+| Test Set | 300 samples (20%) |
+| Test Samples per Class | 100 |
+
+#### Classification Report
+
+<p align="center">
+  <img src="images/intent_router_metrics.svg" width="100%"/>
+</p>
+
+#### Confusion Matrix
+
+<p align="center">
+  <img src="images/Intent_Router_Confusion_Matrix.svg" width="100%"/>
+</p>
+
+> [!NOTE]
+> Evaluation was performed on a custom-labelled, stratified held-out test set. Real-world performance may vary.
+
 ## Database Design
 
 Agent 247 uses **SQLite** to store structured restaurant, food catalogue and customer review data.
