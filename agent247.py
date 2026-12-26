@@ -78,7 +78,7 @@ def handle_message(message: str):
             "type": "activity",
             "stage": "classifying",
             "status": "pending",
-            "title": f"Classifying user intent....."
+            "title": "Classifying user intent....."
         }
 
         classification = classify_intent(message)
@@ -88,6 +88,7 @@ def handle_message(message: str):
             "type": "activity",
             "stage": "classifying",
             "status": "done",
+            "title": "Classifying user intent....."
         }
 
         # Send intent information to the UI
