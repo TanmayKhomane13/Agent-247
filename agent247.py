@@ -121,6 +121,164 @@ Tool_Selection_Prompt = TOOL_SELECTION_PROMPT_TEMPLATE.format(
 )
 # --------------------------------------
 
+# ----------- The Agent ----------------
+def agent(user_query):
+    # 1. Prepare messages
+    messages = [
+        {
+            "role": "system",
+            "content": Tool_Selection_Prompt
+        },
+        {
+            "role": "user",
+            "content": user_query
+        }
+    ]
+
+    # 2. Convert messages to supported chat template
+    prompt = genLLM_tokenizer.apply_chat_template(
+        messages,
+        tokenize = False,
+        add_generation_prompt = True
+    )
+
+    yield {
+        "type": "activity",
+        "stage": "selecting",
+        "status": "pending",
+        "title": f"Selecting tool..."
+    }
+
+    # 3. Get Decision
+    response = generate_response(prompt)
+
+    yield {
+        "type": "activity",
+        "stage": "selecting",
+        "status": "done",
+        "title": f"Selecting tool..."
+    }
+
+    # 4. Parse json
+    try:
+        decision = json.loads(response)
+    except json.JSONDecodeError:
+        yield {
+            "type": "response",
+            "content": "Couldn't process this. Try again later..."
+        }
+        return
+
+    tool_name = decision.get("tool")
+
+    # 5. Handle direct answer
+    if tool_name is None:
+        answer = decision.get("answer", "No answer provided.")
+        yield {
+            "type": "response",
+            "content": answer
+        }
+        return 
+
+    # 6. Validate tool
+    if tool_name not in available_tools:
+        yield {
+            "type": "response",
+            "content": "Tool not available."
+        }
+        return
+
+    arguments = decision.get("arguments", {})
+
+    if not isinstance(arguments, dict):
+        yield {
+            "type": "response",
+            "content": "The agent extracted invalid tool arguments."
+        }
+        return
+
+    # 7. Execute tool
+    yield {
+        "type": "activity",
+        "stage": "executing",
+        "status": "pending",
+        "title": f"Executing tool: {tool_name}"
+    }
+
+    try:
+        result = available_tools[tool_name].invoke(arguments)
+
+        yield {
+            "type": "activity",
+            "stage": "executing",
+            "status": "done",
+            "title": f"Executing tool: {tool_name}"
+        }
+
+        print(f"\nTool: {tool_name}")
+        print(f"Arguments: {arguments}")
+        print(f"Result: {result}")
+
+    except Exception as error:
+        yield {
+            "type": "activity",
+            "stage": "executing",
+            "status": "done",
+            "title": f"Tool execution failed: {error}"
+        }
+
+        yield {
+            "type": "response",
+            "content": "I couldn't retrieve the food options. Please try again."
+        }
+        return
+    
+    # 8. Generate final response
+    yield {
+        "type": "activity",
+        "stage": "generating",
+        "status": "pending",
+        "title": "Generating response..."
+    }
+
+    final_messages = [
+        {
+            "role": "system",
+            "content": (
+                "Answer the user's query using the tool result."
+                "Do not invent information."
+            )
+        },
+        {
+            "role": "user",
+            "content": (
+                f"Original query: {user_query}\n"
+                f"Tool result: {result}"
+            )
+        }
+    ] 
+
+    final_prompt = genLLM_tokenizer.apply_chat_template(
+        final_messages,
+        tokenize = False,
+        add_generation_prompt = True
+    )   
+
+    response = generate_response(final_prompt)
+
+    yield {
+        "type": "activity",
+        "stage": "generating",
+        "status": "done"
+    }
+
+    yield {
+        "type": "response",
+        "content": response
+    }
+
+# --------------------------------------
+
 # ------- MAIN PIPELINE ----------------
 def handle_message(message: str):
     """
@@ -164,6 +322,9 @@ def handle_message(message: str):
                 "type": "response",
                 "content": answer
             }
+
+        elif intent == "FOOD_QUERY":
+            yield from agent(message)
 
         elif intent == "OUT_OF_SCOPE":
             messages = [
