@@ -1,4 +1,6 @@
 import gradio as gr
+import time
+
 from agent247 import handle_message
 
 custom_css = """
@@ -91,27 +93,61 @@ textarea {
 """
 
 def respond(message, history):
+    messages = []
+    activity_indices = {}
+    start_time = time.time()
+    
     for event in handle_message(message):
 
-        if event["type"] == "activity":
-            yield gr.ChatMessage(
-                content = event["title"],
-                metadata = {
-                    "title": "Classifying user intent.....",
-                    "status": event["status"]
-                },
+        if event["type"] == "intent":
+            messages.append(
+                gr.ChatMessage(
+                    role = "assistant",
+                    content = f"Detected Intent: **{event['content']}**",
+                    metadata = {
+                        "title": "Classifying User Intent...",
+                        "status": "done"
+                    }
+                )
             )
 
-        elif event["type"] == "intent":
-            yield gr.ChatMessage(
-                role = "assistant",
-                content = f"Detected Intent: {event['content']}"
-            )
+        elif event["type"] == "activity":
+            stage = event["stage"]
+
+            if event["status"] == "pending":
+                messages.append(
+                    gr.ChatMessage(
+                        role = "assistant",
+                        content = event.get("content", ""),
+                        metadata = {
+                            "title": event["title"],
+                            "status": "pending"
+                        }
+                    )
+                )
+
+                activity_indices[stage] = len(messages) - 1
+
+            elif event["status"] == "done":
+                if stage in activity_indices:
+                    index = activity_indices[stage]
+                    messages[index].metadata["status"] = "done"
 
         elif event["type"] == "response":
-            yield gr.ChatMessage(
-                content = event["content"]
+            messages.append(
+                gr.ChatMessage(
+                    role = "assistant",
+                    content = event["content"]
+                )
             )
+
+        # Update total execution time
+        if messages and messages[0].metadata:
+            total_time = round(time.time() - start_time, 2)
+            messages[0].metadata["duration"] = total_time
+
+        yield messages
+
 
 
 custom_theme = gr.themes.Base(
