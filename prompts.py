@@ -2,7 +2,7 @@ import json
 from langchain_core.prompts import PromptTemplate
 
 # -------------- GENERAL PROMPT ----------------------------
-GENERAL_PROMPT = """
+GENERAL_SYSTEM_PROMPT = """
 You are Agent 247, a Quick-Service Food (QSF) discovery and recommendation assistant.
 
 Your role is to assist users with general conversations and questions
@@ -18,11 +18,9 @@ Instructions:
 - Do not invent food details, prices, or nutritional information.
 - Do not claim to have completed any action unless it has actually been completed.
 
-User message: {user_question}
 
 Response:
 """
-GENERAL_PROMPT_TEMPLATE = PromptTemplate.from_template(GENERAL_PROMPT)
 # -----------------------------------------------------
 
 # -------------- OUT_OF_SCOPE PROMPT ------------------
@@ -40,11 +38,8 @@ Instructions:
 about Quick-Service Food discovery and recommendation.
 - Keep the response concise, friendly, and professional.
 
-User message: {user_question}
-
 Response:
 """
-OUT_OF_SCOPE_PROMPT_TEMPLATE = PromptTemplate.from_template(OUT_OF_SCOPE_PROMPT)
 # -----------------------------------------------------
 
 # ----------------- TOOL SELECTION PROMPT -----------------
