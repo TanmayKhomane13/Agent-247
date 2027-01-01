@@ -6,14 +6,26 @@ import traceback
 import torch
 from transformers import (
     AutoTokenizer,
-    AutoModelForSequenceClassification
+    AutoModelForSequenceClassification,
+    AutoModelForCausalLM,
+    pipeline
 )
 from peft import PeftModel
+
+from tools import search_food
+
+from prompts import (
+    TOOL_SELECTION_PROMPT_TEMPLATE,
+    GENERAL_SYSTEM_PROMPT,
+    OUT_OF_SCOPE_PROMPT
+)
 # --------------------------------------
 
 # ------ 2. Paths ----------------------
 INTENT_BASE = "distilbert-base-uncased"
 AGENT247_INTENT_ROUTER = "models/Agent_247_Intent_Router"
+
+GENLLM_BASE = "Qwen/Qwen2.5-3B-Instruct"
 # --------------------------------------
 
 # ------ 3. Device Configuration -------
@@ -41,6 +53,31 @@ ID2LABEL = {
 }
 print("AGENT 247 Intent Router loaded.....")
 os.system('clear')
+
+# 2. Agent 247 GenLLM
+print("Loading Agent 247 GenLLM...")
+genLLM_base = AutoModelForCausalLM.from_pretrained(
+    GENLLM_BASE,
+    dtype = torch.float16,
+    local_files_only = True
+).to(device)
+genLLM_tokenizer = AutoTokenizer.from_pretrained(GENLLM_BASE)
+
+generator = pipeline(
+    'text-generation',
+    model = genLLM_base,
+    tokenizer = genLLM_tokenizer,
+    max_new_tokens = 1024,
+    return_full_text = False
+)
+
+os.system("clear")
+
+def generate_response(prompt: str) -> str:
+    """Generate a response using GenLLM."""
+    response = generator(prompt)
+
+    return response[0]["generated_text"].strip()
 # --------------------------------------
 
 # -------- Intent Classification --------
@@ -74,28 +111,64 @@ def handle_message(message: str):
         if not isinstance(message, str) or not message.strip():
             raise ValueError("Message cannot be empty.")
 
-        yield {
-            "type": "activity",
-            "stage": "classifying",
-            "status": "pending",
-            "title": "Classifying user intent....."
-        }
-
         classification = classify_intent(message)
         intent = classification["intent"]
-
-        yield {
-            "type": "activity",
-            "stage": "classifying",
-            "status": "done",
-            "title": "Classifying user intent....."
-        }
 
         # Send intent information to the UI
         yield {
             "type": "intent",
             "content": intent
         }
+
+        if intent == "GENERAL":
+            messages = [
+                {
+                    "role": "system",
+                    "content": GENERAL_SYSTEM_PROMPT
+                },
+                {
+                    "role": "user",
+                    "content": message
+                }
+            ]
+
+            formatted_prompt = genLLM_tokenizer.apply_chat_template(
+                messages,
+                tokenize = False,
+                add_generation_prompt = True
+            )
+
+            answer = generate_response(formatted_prompt)
+
+            yield {
+                "type": "response",
+                "content": answer
+            }
+
+        elif intent == "OUT_OF_SCOPE":
+            messages = [
+                {
+                    "role": "system",
+                    "content": OUT_OF_SCOPE_PROMPT
+                },
+                {
+                    "role": "user",
+                    "content": message
+                }
+            ]
+
+            formatted_prompt = genLLM_tokenizer.apply_chat_template(
+                messages,
+                tokenize = False,
+                add_generation_prompt = True
+            )
+
+            answer = generate_response(formatted_prompt)
+
+            yield {
+                "type": "response",
+                "content": answer
+            }
 
     except Exception:
         traceback.print_exc()
