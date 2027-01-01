@@ -12,7 +12,9 @@ from transformers import (
 )
 from peft import PeftModel
 
-from tools import search_food
+from tools import (
+    search_food
+)
 
 from prompts import (
     TOOL_SELECTION_PROMPT_TEMPLATE,
@@ -99,6 +101,24 @@ def classify_intent(message: str) -> dict:
     return {
         "intent": ID2LABEL[predicted_id]
     }
+# --------------------------------------
+
+# ------- Register Tools ---------------
+tools = [search_food]
+available_tools = {
+    t.name: t for t in tools
+}
+tool_descriptions = [
+    {
+        "name": t.name,
+        "description": t.description,
+        "arguments": t.args
+    }
+    for t in tools
+]
+Tool_Selection_Prompt = TOOL_SELECTION_PROMPT_TEMPLATE.format(
+    tool_descriptions = json.dumps(tool_descriptions, indent = 2)
+)
 # --------------------------------------
 
 # ------- MAIN PIPELINE ----------------
